@@ -94,6 +94,7 @@ const fullDiagnosisList = [
     'epigastric pain',
     'erosive esophagitis',
     'esophageal candidiasis',
+    'esophagitis',
     'essential hypertension',
 
     'fatigue',
@@ -827,37 +828,13 @@ function checkState() {
     function checkRegulations() {
         let state = document.getElementById('state');
         let note = document.getElementById('stateNote');
-        // Reset all variabeles
-            //let durExComment = '';
-            //let stepComment = '';
-            //let cocComment = '';
-            //let regNote = '';
 
         for(i = 0; i < stateRegulations.length; i++) {
             let stateReg = stateRegulations[i];
             // If state is in the list: Build comment, show on page.
-            if(stateReg.name == state.value) { 
-                /*
-                let stateName = stateReg.fullName; 
+            if(stateReg.name == state.value) {
 
-                if(stateReg.durationException) {
-                    durExComment = '\n - Authorization duration exception may apply.';
-                };
-                
-                if(stateReg.stepTherapyException) {
-                    stepComment = '\n - Step therapy exception may apply.';
-                };
-                
-                if(stateReg.cocTemporaryApproval) {
-                    cocComment = '\n - Continuation of therapy temporary approval for ' + stateReg.cocTemporaryApproval + '. ';
-                };
-
-                // Combine it all into one variable
-                regNote = "Note that for " + stateName + ' (' + state.value + '):' + durExComment + stepComment + cocComment;
-                note.innerText = regNote;
-                */
-
-                let regNote =  "Note that for " + stateReg.fullName + ' (' + state.value + '):';
+                let regNote =  `Note that for ${stateReg.fullName} (${state.value}):`;
                 regNote += stateReg.durationException ? '\n - Authorization duration exception may apply.' : '';
                 regNote += stateReg.stepTherapyException ? '\n - Step therapy exception may apply.' : '';
                 regNote += stateReg.cocTemporaryApproval ? '\n - Continuation of therapy temporary approval for ' + stateReg.cocTemporaryApproval + '. ' : '';
