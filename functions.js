@@ -124,6 +124,9 @@ const fullDiagnosisList = [
     'irritable bowel disease',
     'irritable bowel syndrome',
     'irritable bowel syndrome-constipation',
+    'irritant contact dermatitis',
+
+    'localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes',
 
     'male hypogonadism',
     'mast cell activation',
