@@ -140,6 +140,7 @@ const fullDiagnosisList = [
     'necrotizing fasciitis',
     'neoplasm-related pain',
     'neuralgia',
+    'neuropathic pain',
 
     'obstructive sleep apnea',
     'onychomycosis',
@@ -188,6 +189,7 @@ const fullDiagnosisList = [
     'unspecified dermatitis',
     'urge incontinence',
     'urinary incontinence',
+    'urinary tract infection',
     
     'vitamin D deficiency',
     'vitiligo',
