@@ -341,8 +341,6 @@ function createDenialLanguage() {
             denialLanguageText += form.criteriaName.value;
         }
 
-
-
     // Finishing touches
     document.getElementById('appealDenial2').value = denialLanguageText;
     navigator.clipboard.writeText(denialLanguageText);
@@ -402,3 +400,256 @@ function updateShownDates() {
         daysAfter.classList.remove('showContent');
     }
 }
+
+/* || New saved notes functions */
+// const savedNoteContainer = document.getElementById('');
+/*
+function getFormattedTimestamp() {
+    let now = new Date();
+    let pad = (num) => String(num).padStart(2, '0');
+
+    let day = pad(now.getDate());
+    let month = pad(now.getMonth() + 1); // Months are zero-indexed
+    let year = now.getFullYear();
+
+    let hours = pad(now.getHours());
+    let minutes = pad(now.getMinutes());
+    let seconds = pad(now.getSeconds());
+
+    return `${month}-${day}-${year} at ${hours}:${minutes}:${seconds}`;
+}
+
+function addSavedNote() {
+    //notePreviewText
+
+    //if (!titleText && !bodyText) return;
+
+    // 1. Create the new <section> element
+    const newSection = document.createElement('section');
+
+    // 2. Create and populate child elements
+    const heading = document.createElement('h2');
+    heading.textContent = 'Untitled Section';
+
+    const timestamp = document.createElement('small');
+    timestamp.textContent = `Added on: ${getFormattedTimestamp()}`;
+    timestamp.style.display = 'block';
+    timestamp.style.color = '#666';
+
+    const paragraph = document.createElement('p');
+    paragraph.textContent = notePreviewText;
+
+    // 3. Create action buttons container
+const btnGroup = document.createElement('div');
+      btnGroup.className = 'btn-group';
+
+      // Edit / Done toggle button
+      const editBtn = document.createElement('button');
+      editBtn.textContent = 'Edit';
+      editBtn.className = 'edit-btn';
+      let isEditing = false;
+      let editArea = null;
+
+      editBtn.addEventListener('click', () => {
+        if (!isEditing) {
+          // Switch to edit mode: replace <p> with <textarea>
+          editArea = document.createElement('textarea');
+          editArea.className = 'edit-textarea';
+          editArea.rows = 4;
+          editArea.value = paragraph.textContent;
+
+          paragraph.replaceWith(editArea);
+          editArea.focus();
+          editBtn.textContent = 'Done';
+          isEditing = true;
+        } else {
+          // Save changes: replace <textarea> back with <p>
+          paragraph.textContent = editArea.value;
+          editArea.replaceWith(paragraph);
+          editBtn.textContent = 'Edit';
+          isEditing = false;
+        }
+      });
+
+
+      // Remove button
+    const deleteBtn = document.createElement('button');
+    deleteBtn.textContent = 'Remove';
+    deleteBtn.className = 'delete-btn';
+    deleteBtn.addEventListener('click', () => newSection.remove());
+
+    /*
+    // 3. Assemble and insert at the TOP of the container
+    newSection.append(heading, timestamp, paragraph, deleteBtn);
+    savedNoteContainer.prepend(newSection);
+
+    // 4. Clear the inputs
+    titleInput.value = '';
+    bodyInput.value = '';
+    
+
+    // 4. Assemble and prepend to the top of the container
+      btnGroup.append(copyBtn, editBtn, deleteBtn);
+      newSection.append(heading, timestamp, paragraph, btnGroup);
+      container.prepend(newSection);
+
+      // 5. Clear inputs
+      titleInput.value = '';
+      bodyInput.value = '';
+      */
+       
+    const container = document.getElementById('saved-notes-container');
+
+    function getFormattedTimestamp() {
+        let now = new Date();
+        let pad = (num) => String(num).padStart(2, '0');
+
+        let day = pad(now.getDate());
+        let month = pad(now.getMonth() + 1); // Months are zero-indexed
+        let year = now.getFullYear();
+
+        let hours = pad(now.getHours());
+        let minutes = pad(now.getMinutes());
+        let seconds = pad(now.getSeconds());
+
+        return `${month}-${day}-${year} at ${hours}:${minutes}:${seconds}`;
+    }
+
+    function addSavedNote() {
+        // 0. Create section container 
+        const sectionContainer = document.createElement('div');
+        sectionContainer.className = 'container background-color-primary';
+
+        // 1. Create the new <section> element
+        const newSection = document.createElement('section');
+
+        // 2. Create heading and timestamp
+        const heading = document.createElement('div');
+        heading.className = 'heading align-center flex sticky-heading';
+
+        const headingTitle = document.createElement('h3');
+        headingTitle.textContent = document.getElementById('drug').value;
+
+        const timestamp = document.createElement('small');
+        timestamp.textContent = `Added on: ${getFormattedTimestamp()}`;
+        timestamp.style.display = 'block';
+        timestamp.className = 'characterLimitGreen';
+
+        // 2. Create paragraph
+        const paragraph = document.createElement('div');
+        paragraph.className = 'padding-right-left-10';
+
+        const paragraphText = document.createElement('p');
+        paragraphText.textContent = notePreviewText;
+
+        // 3. Create action buttons container
+        const btnGroup = document.createElement('div');
+        btnGroup.className = 'btn-group footing';
+
+        // Copy button 
+        const copyBtn = document.createElement('button');
+        copyBtn.textContent = 'Copy';
+        copyBtn.className = 'copy-btn';
+        copyBtn.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(paragraph.textContent);
+                copyBtn.textContent = 'Copied!';
+                setTimeout(() => (copyBtn.textContent = 'Copy'), 1500);
+            } catch (err) {
+                alert('Failed to copy text.');
+            }
+        });
+
+        // Edit / Done toggle button
+        const editBtn = document.createElement('button');
+        editBtn.textContent = 'Edit';
+        editBtn.className = 'edit-btn';
+        let isEditing = false;
+        let editArea = null;
+
+        editBtn.addEventListener('click', () => {
+            if (!isEditing) {
+                // Switch to edit mode: replace <p> with <textarea>
+                editArea = document.createElement('textarea');
+                editArea.className = 'edit-textarea';
+                editArea.rows = 4;
+                editArea.value = paragraph.textContent;
+
+                paragraph.replaceWith(editArea);
+                editArea.focus();
+                editBtn.textContent = 'Done';
+                isEditing = true;
+            } else {
+                // Save changes: replace <textarea> back with <p>
+                paragraph.textContent = editArea.value;
+                editArea.replaceWith(paragraph);
+                editBtn.textContent = 'Edit';
+                isEditing = false;
+            }
+        });
+
+        // Remove button
+        const deleteBtn = document.createElement('button');
+        deleteBtn.textContent = 'Remove';
+        deleteBtn.className = 'delete-btn';
+        deleteBtn.addEventListener('click', () => newSection.remove());
+
+        // 4. Assemble and prepend to the top of the container
+        btnGroup.append(copyBtn, editBtn, deleteBtn);
+        heading.append(headingTitle, timestamp)
+        paragraph.append(paragraphText);
+        newSection.append(heading, paragraph, btnGroup);
+        sectionContainer.append(newSection);
+        container.prepend(sectionContainer);
+}
+
+/*    //<div class="container" id="noteOneBody">
+        //<div class="heading align-center flex sticky-heading">
+            //<H3>Saved note #1</H3>
+        //</div>
+
+        //<!--un-editable span shown by default. Hides when Edit button clicked. Reappears with Cancel or Save button. -->
+        //<div id="noteOneText" class="background-color-primary padding-5-10-10-10">
+            //<span id="noteOne">
+                //Note will appear here once saved.
+               // <br>
+                //<br>
+           // </span>
+       // </div>
+
+        //<!--Textarea hidden initially. Shon when Edit clicked.-->
+        //<div id="noteOneEdit" class="background-color-primary padding-5-10-10-10 display-none">
+            //<textarea 
+               // id="editnoteOne"
+              //  class="bigTextarea editTextarea"
+              //  placeholder="nothing to edit"></textarea>
+           // <br>
+       // </div>
+
+        <div class="footing">
+            <button 
+                type="button" 
+                id="noteOneSaveButton" 
+                onclick="saveThis('noteOne')"
+                >Save</button> <!--Always shown-->
+
+            <button 
+                type="button" 
+                id="noteOneEditButton"
+                onclick="editButton('noteOne')"
+                >Edit</button>    
+
+            <button 
+                type="button" 
+                id="noteOneCancelButton"
+                class="display-none" 
+                onclick="cancelButton('noteOne')"
+                >Cancel</button>
+
+            <span 
+                id="noteOneSaved" 
+                class="hideStart"
+                >Copied to clipboard</span> <!--Text shows when save clicked-->
+        </div>
+    </div>
+    */

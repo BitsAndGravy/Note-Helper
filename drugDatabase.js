@@ -1204,7 +1204,7 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "Wegovy pen",
         diagnosis: "obesity",
-        altDiagnosis: "NASH",
+        altDiagnosis: "nonalcoholic steatohepatitis (NASH)",
         formulary: false, 
     }, 
     {
@@ -1225,12 +1225,12 @@ const drugDatabase = [ // for getQuantity()
     }, 
     {
         drug: "Xcopri tablet",
-        diagnosis: "partial seizures",
+        diagnosis: "focal seizures",
         formulary: false, 
     }, 
     {
         drug: "Xcopri titration pack",
-        diagnosis: "partial seizures",
+        diagnosis: "focal seizures",
         formulary: false, 
     }, 
     {

@@ -100,6 +100,7 @@ const fullDiagnosisList = [
     'fatigue',
     'fatigue related to multiple sclerosis',
     'fatty liver',
+    'focal seizures',
 
     'gastritis',
     'gender identity disorder',
@@ -126,7 +127,7 @@ const fullDiagnosisList = [
     'irritable bowel syndrome-constipation',
     'irritant contact dermatitis',
 
-    'localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes',
+    'localization-related (focal) (partial) epilepsy',
 
     'male hypogonadism',
     'mast cell activation',
@@ -422,6 +423,7 @@ function checkForm() { // Used for the Save button. checks if age input is fille
     function saveNote() { 
         saveText();
         copyText();
+        addSavedNote();
     }
 
         // Saves the note to the bottom of the page for reference.
