@@ -682,7 +682,7 @@ function getQuantity() {
             
             // If a specialty drug, highlight in red.
             if(drugDatabase[i].specialty) { 
-                form.drug.style.backgroundColor = 'red';
+                form.drug.style.borderColor = 'red';
             } 
 
             // Prefill the diagnosis field. 

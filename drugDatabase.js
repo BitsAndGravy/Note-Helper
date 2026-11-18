@@ -460,6 +460,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Humira pen",
+        diagnosis: "Crohn's disease", 
+        specialty: true, 
+    },  
+    {
         drug: "Ibsrela tablet",
         diagnosis: "IBS-C", 
         formulary: false, 
@@ -935,6 +940,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "sitagliptin-metformin tablet", 
         diagnosis: "T2DM",
         formulary: false,
+    }, 
+    {
+        drug: "Skyrizi pen", 
+        diagnosis: "psoriasis vulgaris",
+        specialty: true,
     }, 
     {
         drug: "sodium sulfacetamide-sulfur cleanser", 
