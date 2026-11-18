@@ -122,6 +122,12 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Bimzelx autoinjector",
+        diagnosis: "hidradenitis suppurativa",
+        formulary: false,
+        specialty: true, 
+    },  
+    {
         drug: "bismuth-metronidazole-tetracycline capsule",
         diagnosis: "H. pylori infection",
         altDiagnosis: "GERD", 
@@ -333,6 +339,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "duloxetine 40 mg capsule",
         diagnosis: "major depressive disorder", 
         formulary: false, 
+    },  
+    {
+        drug: "Dupixent pen",
+        diagnosis: "eosinophilic esophagitis", 
+        specialty: true, 
     },  
     {
         drug: "Durysta implant",
@@ -1262,6 +1273,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "Xiidra eye drops",
         diagnosis: "dry eye syndrome",
         altDiagnosis: "keratoconjunctivitis sicca",
+    }, 
+    {
+        drug: "Xolair syringe",
+        diagnosis: "idiopathic urticaria",
+        specialty: true, 
     }, 
     {
         drug: "Xphozah tablet",
