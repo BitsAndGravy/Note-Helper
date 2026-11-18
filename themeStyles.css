@@ -572,7 +572,7 @@
     --header-background: #354076;
     --footer-background: var(--header-background);
     --body-primary-color: #896fb9;
-    --body-secondary-color: #ffffff33;
+    --body-secondary-color: #6e5994;
     --body-border-color: var(--button-hover);
     --body-gradient: #6b65a3, var(--body-primary-color), #ab84cf;
     --shadow: #00000086;
@@ -597,7 +597,7 @@
     --input-background-focus: #12143fCC;
     --input-accent-color: var(--button-hover);
     --input-border: black;
-    --input-border-focus: var(--header-background);
+    --input-border-focus: #ebbb88;
 }
 
 [data-theme='fungal-wastes'] {
