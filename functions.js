@@ -673,7 +673,7 @@ function getQuantity() {
     startTimer();
 
     // Erase color if previously a specialty drug.
-    document.getElementById('drug').style.backgroundColor = ''; 
+    document.getElementById('drug').style.borderColor = ''; 
 
     let drugName = document.getElementById('drug').value;
     let form = document.getElementById('mainForm');

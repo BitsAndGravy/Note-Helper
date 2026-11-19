@@ -117,6 +117,11 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "insomnia", 
     },  
     {
+        drug: "Benlysta autoinjector",
+        diagnosis: "lupus erythematosus",
+        specialty: true, 
+    },  
+    {
         drug: "Bijuva capsule",
         diagnosis: "menopausal and female climacteric states",
         formulary: false, 
