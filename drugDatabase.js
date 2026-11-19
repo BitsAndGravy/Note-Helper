@@ -379,6 +379,11 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "whipworm", 
     },  
     {
+        drug: 'entecavir tablet',
+        diagnosis: 'hepatitis B',
+        specialty: true,
+    },  
+    {
         drug: "Eohilia suspension packet",
         diagnosis: "eosinophilic esophagitis", 
         formulary: false, 
