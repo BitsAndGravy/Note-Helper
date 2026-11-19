@@ -139,6 +139,24 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     },  
     {
+        drug: "Botox vial",
+        diagnosis: "migraine prophylaxis",
+        specialty: true, 
+        formulary: false,
+    },  
+    {
+        drug: "Botox vial 100 units",
+        diagnosis: "migraine prophylaxis",
+        specialty: true, 
+        formulary: false,
+    },  
+    {
+        drug: "Botox vial 200 units",
+        diagnosis: "migraine prophylaxis",
+        specialty: true, 
+        formulary: false,
+    },  
+    {
         drug: "brimonidine-timolol eye drops",
         diagnosis: "primary open-angle glaucoma",
     },  
@@ -384,9 +402,19 @@ const drugDatabase = [ // for getQuantity()
         specialty: true,
     },  
     {
+        drug: 'entecavir tablet 0.5 mg',
+        diagnosis: 'hepatitis B',
+        specialty: true,
+    },  
+    {
         drug: "Eohilia suspension packet",
         diagnosis: "eosinophilic esophagitis", 
         formulary: false, 
+    },  
+    {
+        drug: 'Epclusa tablet',
+        diagnosis: 'hepatitis C',
+        specialty: true,
     },  
     {
         drug: "EpiCeram skin barrier emulsion",
