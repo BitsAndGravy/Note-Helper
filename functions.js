@@ -422,9 +422,9 @@ function checkForm() { // Used for the Save button. checks if age input is fille
 
     // Copies note to clipboard and outputs preview at the bottom of the page.
     function saveNote() { 
-        // saveText(); in favor of addSavedNote
+        // saveText(); in favor of 
         copyText();
-        addSavedNote();
+        addSavedNote('note');
     }
 
     /*
@@ -475,7 +475,8 @@ function checkForm() { // Used for the Save button. checks if age input is fille
 
 
 /* ||| Reset button */
-function resetForm() { // After clicking the Reset button        
+function resetForm() { // After clicking the Reset button    
+    addSavedNote('resetNote');    
     document.getElementById('mainForm').reset();
     document.getElementById('appealForm').reset();
     document.getElementById('iroForm').reset();
@@ -1474,6 +1475,7 @@ function copyAppealText() {
 }
 
 function copyIROtext() {
+    addSavedNote('iro');
     let element = 'iroCompleteNote';
     let textToCopy = document.getElementById(element).innerText;
     navigator.clipboard.writeText(textToCopy);

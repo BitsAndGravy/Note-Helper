@@ -343,6 +343,7 @@ function createDenialLanguage() {
 
     // Finishing touches
     document.getElementById('appealDenial2').value = denialLanguageText;
+    addSavedNote('denialLanguage');
     navigator.clipboard.writeText(denialLanguageText);
     animateText("createDenialLanguageTextAnimation");
 
@@ -376,6 +377,7 @@ function createDenialLanguage() {
 // When copy button clicked in appeal denial language section
 function copyDenialLanguage() {
     let textToCopy = document.getElementById('appealDenial2').value;
+    addSavedNote('denialLanguage');
     navigator.clipboard.writeText(textToCopy);
     animateText('copyDenialLanguageTextAnimation');
 }
@@ -421,7 +423,33 @@ function updateShownDates() {
         return `${month}-${day}-${year} at ${hours}:${minutes}:${seconds}`;
     }
 
-    function addSavedNote() {
+    function addSavedNote(saveType) {
+        let title = '';
+        let text = '';
+
+        // -1. Determine save type
+        // Clicked Save button for note
+        if(saveType === 'note') {
+            title = document.getElementById('drug').value;
+            text = notePreviewText;
+        
+        // Clicked Create or Copy for Appeal denial language builder
+        } else if(saveType === 'denialLanguage') {
+            title = 'Appeal DL for ' + document.getElementById('drug').value;
+            text = document.getElementById('appealDenial2').value;
+
+        // Clicked Copy for IRO note
+        } else if(saveType === 'iro') {
+            title = 'IRO note for ' + document.getElementById('drug').value;
+            text = document.getElementById('iroCompleteNote').innerText;
+
+        // Error
+        } else {
+            title = 'Error';
+            text = 'Error - likely a missing or incorrect parameter';
+        }
+
+
         // 0. Create section container 
         const sectionContainer = document.createElement('div');
         sectionContainer.className = 'container background-color-primary';
@@ -434,7 +462,7 @@ function updateShownDates() {
         heading.className = 'heading align-center flex sticky-heading';
 
         const headingTitle = document.createElement('h3');
-        headingTitle.textContent = document.getElementById('drug').value;
+        headingTitle.textContent = title;
 
         const timestamp = document.createElement('small');
         timestamp.textContent = `Added on: ${getFormattedTimestamp()}`;
@@ -446,7 +474,7 @@ function updateShownDates() {
         paragraph.className = 'padding-right-left-10';
 
         const paragraphText = document.createElement('p');
-        paragraphText.textContent = notePreviewText;
+        paragraphText.textContent = text;
 
         // 3. Create action buttons container
         const btnGroup = document.createElement('div');
@@ -507,55 +535,4 @@ function updateShownDates() {
         newSection.append(heading, paragraph, btnGroup);
         sectionContainer.append(newSection);
         container.prepend(sectionContainer);
-}
-
-/*    //<div class="container" id="noteOneBody">
-        //<div class="heading align-center flex sticky-heading">
-            //<H3>Saved note #1</H3>
-        //</div>
-
-        //<!--un-editable span shown by default. Hides when Edit button clicked. Reappears with Cancel or Save button. -->
-        //<div id="noteOneText" class="background-color-primary padding-5-10-10-10">
-            //<span id="noteOne">
-                //Note will appear here once saved.
-               // <br>
-                //<br>
-           // </span>
-       // </div>
-
-        //<!--Textarea hidden initially. Shon when Edit clicked.-->
-        //<div id="noteOneEdit" class="background-color-primary padding-5-10-10-10 display-none">
-            //<textarea 
-               // id="editnoteOne"
-              //  class="bigTextarea editTextarea"
-              //  placeholder="nothing to edit"></textarea>
-           // <br>
-       // </div>
-
-        <div class="footing">
-            <button 
-                type="button" 
-                id="noteOneSaveButton" 
-                onclick="saveThis('noteOne')"
-                >Save</button> <!--Always shown-->
-
-            <button 
-                type="button" 
-                id="noteOneEditButton"
-                onclick="editButton('noteOne')"
-                >Edit</button>    
-
-            <button 
-                type="button" 
-                id="noteOneCancelButton"
-                class="display-none" 
-                onclick="cancelButton('noteOne')"
-                >Cancel</button>
-
-            <span 
-                id="noteOneSaved" 
-                class="hideStart"
-                >Copied to clipboard</span> <!--Text shows when save clicked-->
-        </div>
-    </div>
-    */
+    }
