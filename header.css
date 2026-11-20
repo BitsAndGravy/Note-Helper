@@ -178,9 +178,9 @@ button:active {
 .container {/* Used to create a border around Note Helper, Preview, and Saved Notes */
     border: 2px solid var(--body-border-color);
     border-radius: 20px;
-    margin: 10px;
     box-shadow: 5px 10px 15px var(--shadow);
     min-width: 513px;
+    margin-bottom: 30px;
 }
 
 .container-mini { /* Used for appeals add-ons */
@@ -189,6 +189,8 @@ button:active {
     box-shadow: 5px 10px 15px var(--shadow);
     width: 470px;
     justify-content: center;
+    margin-bottom: 30px;
+
 }
 
 .cursor-pointer {
@@ -199,6 +201,10 @@ button:active {
 
 .display-none {
     display: none;
+}
+
+.end-section-spacer {
+    margin-bottom: 50px;
 }
 
 .false-button {
@@ -393,7 +399,11 @@ input[type=text] {
 }
 
 .padding-5-10-10-10 {
-    padding: 5px 10px 10px 10px; /* Top, right, bottom, left */
+    padding: 5px 10px 10px 10px;
+}
+
+.padding-10-10-20-10 {
+    padding: 10px 10px 20px 10px;
 }
 
 .padding-right-5 {

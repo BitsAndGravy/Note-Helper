@@ -439,7 +439,7 @@ function updateShownDates() {
         const timestamp = document.createElement('small');
         timestamp.textContent = `Added on: ${getFormattedTimestamp()}`;
         timestamp.style.display = 'block';
-        timestamp.className = 'characterLimitGreen';
+        //timestamp.className = 'characterLimitGreen';
 
         // 2. Create paragraph
         const paragraph = document.createElement('div');
