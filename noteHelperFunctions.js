@@ -459,7 +459,7 @@ function updateShownDates() {
 
         // 2. Create heading and timestamp
         const heading = document.createElement('div');
-        heading.className = 'heading align-center flex sticky-heading';
+        heading.className = 'align-center flex heading justify-space-between sticky-heading';
 
         const headingTitle = document.createElement('h3');
         headingTitle.textContent = title;
@@ -467,7 +467,7 @@ function updateShownDates() {
         const timestamp = document.createElement('small');
         timestamp.textContent = `Added on: ${getFormattedTimestamp()}`;
         timestamp.style.display = 'block';
-        //timestamp.className = 'characterLimitGreen';
+        timestamp.className = 'padding-right-10';
 
         // 2. Create paragraph
         const paragraph = document.createElement('div');
