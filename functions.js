@@ -422,13 +422,15 @@ function checkForm() { // Used for the Save button. checks if age input is fille
 
     // Copies note to clipboard and outputs preview at the bottom of the page.
     function saveNote() { 
-        saveText();
+        // saveText(); in favor of addSavedNote
         copyText();
         addSavedNote();
     }
 
+    /*
         // Saves the note to the bottom of the page for reference.
         function saveText() { 
+            
             // Add note to save list
             saveList.unshift(notePreviewText);
             
@@ -440,7 +442,7 @@ function checkForm() { // Used for the Save button. checks if age input is fille
             // Display the saved notes.
             for(i in saveList) 
             document.getElementById(saveNames[i]).innerText = saveList[i];
-        }
+        }*/
 
         // Copies text to clipboard.
         function copyText() { 
@@ -597,8 +599,8 @@ function editButton(noteID) { // Used with Edit button to show the textarea and 
         document.getElementById(editToHide).style.display = 'none';
     }
 
-/* ||| Save button */
-/* ||| Note save button */
+/* ||| Save button 
+/* ||| Note save button 
 function saveThis(noteID) {
     if(detectNoteOrEdit === 'Note') {
         copyTextDuplicate(noteID);
@@ -633,9 +635,10 @@ function saveThis(noteID) {
         document.getElementById(edit).classList.toggle('display-none');
         document.getElementById(cancel).classList.toggle('display-none');
     }
+    */
 
 
-/* ||| Cancel button */
+/* ||| Cancel button 
 function cancelButton (noteID) {
     showThis(noteID, 'Text');
     cancelEdit(noteID);
@@ -650,6 +653,7 @@ function cancelButton (noteID) {
         let originalText = document.getElementById(note);
         textToCancel.value = originalText.innerText;
     }
+        */
 
 /* || Animations */
 /* ||| Animate text when button clicked */
