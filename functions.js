@@ -476,7 +476,7 @@ function checkForm() { // Used for the Save button. checks if age input is fille
 
 /* ||| Reset button */
 function resetForm() { // After clicking the Reset button    
-    addSavedNote('resetNote');    
+    //addSavedNote('resetNote');    
     document.getElementById('mainForm').reset();
     document.getElementById('appealForm').reset();
     document.getElementById('iroForm').reset();

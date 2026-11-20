@@ -426,33 +426,39 @@ function updateShownDates() {
     function addSavedNote(saveType) {
         let title = '';
         let text = '';
+        let containerType = '';
 
         // -1. Determine save type
         // Clicked Save button for note
         if(saveType === 'note') {
             title = document.getElementById('drug').value;
             text = notePreviewText;
+            containerType = 'container';
         
         // Clicked Create or Copy for Appeal denial language builder
         } else if(saveType === 'denialLanguage') {
-            title = 'Appeal DL for ' + document.getElementById('drug').value;
+            title = 'Appeal DL';
             text = document.getElementById('appealDenial2').value;
+            containerType = 'container-mini';
 
         // Clicked Copy for IRO note
         } else if(saveType === 'iro') {
-            title = 'IRO note for ' + document.getElementById('drug').value;
+            title = 'IRO note';
             text = document.getElementById('iroCompleteNote').innerText;
+            containerType = 'container-mini';
 
         // Error
         } else {
             title = 'Error';
             text = 'Error - likely a missing or incorrect parameter';
+            containerType = 'container';
         }
 
 
         // 0. Create section container 
         const sectionContainer = document.createElement('div');
-        sectionContainer.className = 'container background-color-primary';
+        sectionContainer.className = 'background-color-primary';
+        sectionContainer.classList.add(containerType);
 
         // 1. Create the new <section> element
         const newSection = document.createElement('section');
