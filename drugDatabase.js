@@ -413,7 +413,7 @@ const drugDatabase = [ // for getQuantity()
     },  
     {
         drug: 'Epclusa tablet',
-        diagnosis: 'hepatitis C',
+        diagnosis: 'chronic hepatitis C',
         specialty: true,
     },  
     {
@@ -926,6 +926,12 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "drug-induced constipation",
         altDiagnosis: "opioid-induced constipation",
         formulary: false,
+    }, 
+    {
+        drug: 'Repatha SureClick', 
+        diagnosis: 'atherosclerosis',
+        formulary: false,
+        specialty: true,
     }, 
     {
         drug: "Restasis eye drops",
