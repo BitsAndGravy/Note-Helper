@@ -1,12 +1,4 @@
 /* || Dictionaries and constants */
-const saveNames = [ // Used for saveText()
-    'noteOne',  // Most recent note
-    'noteTwo', // Note previously worked on
-    'noteThree'
-]
-
-const saveList = [] // Notes will be saved here with saveText()
-
 const stateClientList = [ // for use with createStateSelectOptions()
     '', // Blank in case someone does not want state pre-filled
     //'AK',   // Alaska
@@ -206,6 +198,7 @@ const mdSpecialtyList = [
     'cardiology',
     'critical care',
     'emergency medicine',
+    'endocrinology',
     'ENT',
     'family medicine',
     'gastroenterology',
@@ -403,16 +396,6 @@ function checkForm() { // Used for the Save button. checks if age input is fille
         textOutput += form.conclusion.value;
         textOutput += form.falseQL.checked ? `\n\nNot a true QL; ${form.comment.value} #${form.properQuantity.value}` : '';
 
-        /*
-        // No MD specialty tag (optional for appeals)
-        let addNoMDspecialtySetting =  localStorage.getItem('addNoMDspecialty');
-        if(addNoMDspecialtySetting == 'yes') {
-            if((form.caseType.value == 'First-level appeal' || form.caseType.value == 'Second-level appeal') && form.mdSpecialty.value == '') {
-                textOutput += '\n\nSpecialist review not required, pending for MD sign off.';
-            }
-        }
-            */
-
         // No MD specialty tag (optional for appeals)
         textOutput += form.noMDspecialty.checked ? '\n\nSpecialist review not required, pending for MD sign off.' : '';
 
@@ -426,23 +409,6 @@ function checkForm() { // Used for the Save button. checks if age input is fille
         copyText();
         addSavedNote('note');
     }
-
-    /*
-        // Saves the note to the bottom of the page for reference.
-        function saveText() { 
-            
-            // Add note to save list
-            saveList.unshift(notePreviewText);
-            
-            // Delete any old notes (keep only 3 notes).
-            if (saveList.length > 3) {
-                saveList.splice(3); 
-            };
-
-            // Display the saved notes.
-            for(i in saveList) 
-            document.getElementById(saveNames[i]).innerText = saveList[i];
-        }*/
 
         // Copies text to clipboard.
         function copyText() { 
@@ -476,7 +442,6 @@ function checkForm() { // Used for the Save button. checks if age input is fille
 
 /* ||| Reset button */
 function resetForm() { // After clicking the Reset button    
-    //addSavedNote('resetNote');    
     document.getElementById('mainForm').reset();
     document.getElementById('appealForm').reset();
     document.getElementById('iroForm').reset();
@@ -570,92 +535,6 @@ function resetForm() { // After clicking the Reset button
         document.getElementById('drug').focus();
     }
 
-/* || Saved notes */
-// In the functions below, consider the Note to be the <div>, and the Edit to be the <textarea>.
-
-var detectNoteOrEdit = 'Note';
-
-/* ||| Edit button */
-function editButton(noteID) { // Used with Edit button to show the textarea and hide the span.
-    showThis(noteID, 'Edit'); // Show textarea
-    editNote(noteID); // Fill textarea with saved note
-    hideThis(noteID, 'Text'); // Hide span
-    detectNoteOrEdit = 'Edit';
-    showButtons(noteID);
-}
-
-    function showThis(note, suffix) { // Shows the textarea. Suffix is either 'note' or 'edit'. With edit button, suffix = 'edit'.
-        noteToShow = note + suffix;
-        document.getElementById(noteToShow).style.display = 'block';
-    }
-
-    function editNote(note) { // Edits saved notes; take text in the span and paste it into a textarea, used with editButton();
-        let temporarySavedNote = document.getElementById(note).innerText;
-        let paste = 'edit' + note;
-        document.getElementById(paste).value = temporarySavedNote;
-    }
-
-    function hideThis(note, suffix) { // Hides the span.
-        editToHide = note + suffix;
-        document.getElementById(editToHide).style.display = 'none';
-    }
-
-/* ||| Save button 
-/* ||| Note save button 
-function saveThis(noteID) {
-    if(detectNoteOrEdit === 'Note') {
-        copyTextDuplicate(noteID);
-
-    } else if(detectNoteOrEdit === 'Edit') {
-        showThis(noteID, 'Text');
-        resaveNote(noteID);
-        hideThis(noteID, 'Edit');
-        copyTextDuplicate(noteID);
-        showButtons(noteID);
-        detectNoteOrEdit = 'Note';
-    }
-}
-
-    function resaveNote(note) { // Copies textarea contents into the saved note.
-        let editedNote = 'edit' + note;
-        let textToSave = document.getElementById(editedNote);
-        let saveID = document.getElementById(note);
-        saveID.innerText = textToSave.value;
-    }
-
-    function copyTextDuplicate(noteID) { // Copies text to clipboard.
-        let textToCopy = document.getElementById(noteID).innerText; 
-        navigator.clipboard.writeText(textToCopy);
-        let textToAnimate = noteID + 'Saved';
-        animateText(textToAnimate);
-    }
-
-    function showButtons(noteID) {
-        let edit = noteID + 'EditButton';
-        let cancel = noteID + 'CancelButton';
-        document.getElementById(edit).classList.toggle('display-none');
-        document.getElementById(cancel).classList.toggle('display-none');
-    }
-    */
-
-
-/* ||| Cancel button 
-function cancelButton (noteID) {
-    showThis(noteID, 'Text');
-    cancelEdit(noteID);
-    hideThis(noteID, 'Edit');
-    detectNoteOrEdit = 'Note';
-    showButtons(noteID);
-}
-
-    function cancelEdit(note) {
-        let cancelThis = 'edit' + note;
-        let textToCancel = document.getElementById(cancelThis);
-        let originalText = document.getElementById(note);
-        textToCancel.value = originalText.innerText;
-    }
-        */
-
 /* || Animations */
 /* ||| Animate text when button clicked */
 function animateText(spanToAnimate) { // Text briefly displays message in the <span>. Activates after clicking a button.
@@ -741,7 +620,6 @@ function getQuantity() {
     checkAutoselectAppeals();
 }
 
-/////// delete?
 function checkAlwaysShowQuantitySetting() {
     if(alwaysShowQuantity == 'no') {
         
@@ -929,14 +807,14 @@ function showQL() {
     }
 }
 
-// When 70 or 76 is checked/unchecked.
+// When 70 or 76 is selected.
 function showQuantity() {
     let alwaysShowQuantity = localStorage.getItem('alwaysShowQuantity'); // Check settings
 
     if(alwaysShowQuantity == 'no') {    // If 'always show quantity' is not selected in settings:
         let form = document.getElementById('mainForm');
         
-        // If 70 and/or 76 is checked:
+        // If 70 and/or 76 is selected:
         if(form.rejectQL.checked || form.rejectCode.value === '70-Non-formulary') {
             // Add class to make it visible, remove class that hides it
             showContent('quantityDiv');
@@ -967,6 +845,7 @@ function showQuantity() {
     appealDenialLanguageTypeUpdate();
 }
 
+/*
 function removeSelection(name) {
     let list = [];
 
@@ -983,6 +862,7 @@ function removeSelection(name) {
     } 
     showQuantity();
 }
+    */
 
     // When info button for case type selected, show date table (help determine eligibility for reopening, appeal, etc). Not sure how to make it work with showDates.
     function processDates() {
@@ -1521,7 +1401,6 @@ function changeTheme(theme) {
 /* || Settings */
 const settingDefault = {
     alwaysShowQuantity: 'yes',
-    //addNoMDspecialty: 'no',
     autoselectAppeal: 'no',
     requireAge: 'no',  
     showTimer: 'yes',

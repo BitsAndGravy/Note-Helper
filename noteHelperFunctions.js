@@ -368,10 +368,11 @@ function createDenialLanguage() {
         else if (state === 'OH') {return 'Ohio'}
         else if (state === 'OK') {return 'Oklahoma'}
         else if (state === 'PA') {return 'Pennsylvania'}
+        else if (state === 'SC') {return 'South Carolina'}
         else if (state === 'TN') {return 'Tennessee'}
         else if (state === 'TX') {return 'Texas'}
         else if (state === 'VA') {return 'Virginia'}
-        else {'[state]'};
+        else {'[please add state]'};
     }
 
 // When copy button clicked in appeal denial language section
