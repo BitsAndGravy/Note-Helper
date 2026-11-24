@@ -938,6 +938,11 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "keratoconjunctivitis",
     },
     {
+        drug: "Retacrit vial",
+        diagnosis: "anemia in CKD",
+        specialty: true,
+    },
+    {
         drug: "Rexulti tablet",
         diagnosis: "major depressive disorder",
         altDiagnosis: "schizophrenia",
@@ -975,6 +980,12 @@ const drugDatabase = [ // for getQuantity()
         drug: "Santyl ointment", 
         diagnosis: "ulcer",
         altDiagnosis: "burn",
+    }, 
+    {
+        drug: "Saphnelo vial", 
+        diagnosis: "systemic lupus erythematosus",
+        formulary: false,
+        specialty: true,
     }, 
     {
         drug: "Savella tablet", 
