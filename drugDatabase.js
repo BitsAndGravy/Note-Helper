@@ -98,6 +98,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Avsola vial",
+        diagnosis: "psoriatic arthropathy", 
+        specialty: true, 
+    },  
+    {
         drug: "azelaic acid gel",
         diagnosis: "rosacea", 
         altDiagnosis: "acne vulgaris",
@@ -424,6 +429,10 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "Eucrisa ointment",
         diagnosis: "dermatitis", 
+    },  
+    {
+        drug: "eslicarbazepine tablet",
+        diagnosis: "convulsions", 
     },  
     {
         drug: "exemestane tablet",
@@ -878,6 +887,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     },
     {
+        drug: "Praluent pen",
+        diagnosis: "hyperlipidemia",
+        specialty: true,
+    },
+    {
         drug: "Prevymis tablet",
         diagnosis: "CMV prevention",
         altDiagnosis: "transplant status", 
@@ -1084,6 +1098,11 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "H. pylori infection",
         altDiagnosis: "GERD",  
         formulary: false, 
+    }, 
+    {
+        drug: "Taltz pen", 
+        diagnosis: "psoriatic arthropathy",
+        specialty: true, 
     }, 
     {
         drug: "tazarotene cream",
