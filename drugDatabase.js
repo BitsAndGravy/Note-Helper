@@ -831,6 +831,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     }, 
     {
+        drug: 'Nucala 100 mg/mL auto-injector',
+        diagnosis: 'chronic obstructive pulmonary disease',
+        specialty: true, 
+    }, 
+    {
         drug: "Nurtec ODT",
         diagnosis: "acute treatment of migraines",
         altDiagnosis: "migraine prophylaxis",

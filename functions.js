@@ -61,6 +61,8 @@ const fullDiagnosisList = [
     'acute vaginitis',
     'alopecia areata',
     'anemia',
+    'ankylosing spondylitis',
+    'arthropathic psoriasis',
     'aspergillosis', 
 
     'bacterial intestinal infection',
@@ -101,6 +103,7 @@ const fullDiagnosisList = [
     'headache',
     'hemorrhoids',
     'hepatic encephalopathy',
+    'heterozygous familial hypercholesterolemia [HeFH]',
     'histoplasmosis',
     'human immunodeficiency virus disease',
     'hyperglyceridemia',
