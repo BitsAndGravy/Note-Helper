@@ -15,6 +15,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: 'Adempas tablet',
+        diagnosis: 'chronic thromboembolic pulmonary hypertension', 
+        specialty: true, 
+    },  
+    {
         drug: "Adderall tablet",
         diagnosis: "ADHD", 
         formulary: false, 
@@ -265,6 +270,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "Combipatch patch",
         diagnosis: "menopausal and female climacteric states",
         formulary: false, 
+    },  
+    {
+        drug: 'Cosentyx pen',
+        diagnosis: 'hidradenitis suppurativa',
+        specialty: true, 
     },  
     {
         drug: "Creon DR capsule",
