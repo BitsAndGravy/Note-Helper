@@ -803,6 +803,12 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "anaphylaxis",
     }, 
     {
+        drug: "Nemluvio 30 mg pen",
+        diagnosis: "prurigo nodularis",
+        formulary: false,
+        specialty: true,
+    }, 
+    {
         drug: "Nexletol tablet",
         diagnosis: "hyperlipidemia",
         altDiagnosis: "hypercholesterolemia", 
@@ -1161,6 +1167,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "Trintellix tablet",
         diagnosis: "major depressive disorder",
         formulary: false,     
+    }, 
+    {
+        drug: "Triptodur 22.5 mg kit",
+        diagnosis: "hyperfunction of pituitary gland",
+        specialty: true,     
     }, 
     {
         drug: "Trulance tablet", 
