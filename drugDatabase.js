@@ -1174,6 +1174,16 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,     
     }, 
     {
+        drug: "Tremfya 100 mg/mL pen",
+        diagnosis: "Crohn's disease",
+        specialty: true,     
+    }, 
+    {
+        drug: "Tremfya 200 mg/2 mL pen",
+        diagnosis: "Crohn's disease",
+        specialty: true,     
+    }, 
+    {
         drug: "tretinoin cream",
         diagnosis: "acne vulgaris",
         quantityLimitCriteria: true,     
