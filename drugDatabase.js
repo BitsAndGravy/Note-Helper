@@ -5,6 +5,18 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: 'adalimumab',
+        diagnosis: "Crohn's disease", 
+        formulary: false,
+        specialty: true, 
+    },  
+    {
+        drug: 'adalimumab-adaz 40 mg pen',
+        diagnosis: "Crohn's disease", 
+        formulary: false,
+        specialty: true, 
+    },   
+    {
         drug: "adapalene gel",
         diagnosis: "acne vulgaris", 
         quantityLimitCriteria: true, 
@@ -381,6 +393,12 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "Dupixent pen",
         diagnosis: "eosinophilic esophagitis", 
+        altDiagnosis: 'atopic dermatitis',
+        specialty: true, 
+    },  
+    {
+        drug: 'Dupixent syringe 300 mg/2 mL',
+        diagnosis: 'atopic dermatitis', 
         specialty: true, 
     },  
     {
@@ -410,6 +428,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "Emverm chewable tablet",
         diagnosis: "roundworm",
         altDiagnosis: "whipworm", 
+    },  
+    {
+        drug: "Envarsus XR tablet",
+        diagnosis: 'transplant status',
+        formulary: false,
     },  
     {
         drug: 'entecavir tablet',
@@ -1187,6 +1210,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "tretinoin cream",
         diagnosis: "acne vulgaris",
         quantityLimitCriteria: true,     
+    }, 
+    {
+        drug: "Trikafta 100-50-75 mg/75 mg packet",
+        diagnosis: 'cystic fibrosis',
+        specialty: true,     
     }, 
     {
         drug: "Trintellix tablet",
