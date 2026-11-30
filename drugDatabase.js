@@ -1,3 +1,5 @@
+const { diag } = require("colorjs.io/src/util.js");
+
 const drugDatabase = [ // for getQuantity()
     {
         drug: "Accrufer capsule",
@@ -788,6 +790,12 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "rheumatoid arthritis",
     }, 
     {
+        drug: "mifepristone 300 mg tablet",
+        diagnosis: "Cushing's syndrome",
+        formulary: false,
+        specialty: true,
+    }, 
+    {
         drug: "mirabegron ER tablet",
         diagnosis: "overactive bladder",
         altDiagnosis: 'frequency of micturition',
@@ -1301,6 +1309,13 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "T2DM",
         formulary: false,
     },
+    {
+        drug: "Vijoice 50 mg tablet",
+        diagnosis: 'ongenital malformation syndrome',
+        altDiagnosis: 'PIKA3CA-related overgrowth spectrum (PROS)',
+        formulary: false, 
+        specialty: true,
+    }, 
     {
         drug: "Voquezna Dual Pak",
         diagnosis: "H. pylori infection",
