@@ -1,5 +1,3 @@
-const { diag } = require("colorjs.io/src/util.js");
-
 const drugDatabase = [ // for getQuantity()
     {
         drug: "Accrufer capsule",
@@ -432,7 +430,12 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "whipworm", 
     },  
     {
-        drug: "Envarsus XR tablet",
+        drug: 'Enbrel syringe',
+        diagnosis: 'rheumatoid arthritis',
+        specialty: true,
+    },  
+    {
+        drug: 'Envarsus XR tablet',
         diagnosis: 'transplant status',
         formulary: false,
     },  
@@ -526,6 +529,12 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "radiculopathy", 
         formulary: false, 
     },  
+    {
+        drug: 'Gelsyn syringe', 
+        diagnosis: 'osteoarthritis', 
+        formulary: false, 
+        specialty: true,
+    }, 
     {
         drug: "Gemtesa tablet", 
         diagnosis: "overactive bladder", 
@@ -681,6 +690,12 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "heart failure" 
     },
     {
+        drug: "Kesimpta pen",
+        diagnosis: 'multiple sclerosis',
+        formulary: false, 
+        specialty: true,
+    },
+    {
         drug: "lacosamide tablet",
         diagnosis: "partial (focal) seizures", 
         altDiagnosis: "generalized tonic-clonic seizures", 
@@ -742,6 +757,12 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "Lokelma powder packet",
         diagnosis: "hyperkalemia",
+    }, 
+    {
+        drug: "Lupkynis capsule",
+        diagnosis: 'glomerular disease in systemic lupus erythematosus',
+        formulary: false, 
+        specialty: true,
     }, 
     {
         drug: "lurasidone tablet",
@@ -940,6 +961,16 @@ const drugDatabase = [ // for getQuantity()
     },
     {
         drug: "Praluent pen",
+        diagnosis: "hyperlipidemia",
+        specialty: true,
+    },
+    {
+        drug: "Praluent pen 150 mg/mL",
+        diagnosis: "hyperlipidemia",
+        specialty: true,
+    },
+    {
+        drug: "Praluent pen 75 mg/mL",
         diagnosis: "hyperlipidemia",
         specialty: true,
     },
@@ -1311,7 +1342,7 @@ const drugDatabase = [ // for getQuantity()
     },
     {
         drug: "Vijoice 50 mg tablet",
-        diagnosis: 'ongenital malformation syndrome',
+        diagnosis: 'congenital malformation syndrome',
         altDiagnosis: 'PIKA3CA-related overgrowth spectrum (PROS)',
         formulary: false, 
         specialty: true,
@@ -1429,6 +1460,11 @@ const drugDatabase = [ // for getQuantity()
     }, 
     {
         drug: "Xolair syringe",
+        diagnosis: "idiopathic urticaria",
+        specialty: true, 
+    }, 
+    {
+        drug: "Xolair autoinjector 300 mg/2 mL",
         diagnosis: "idiopathic urticaria",
         specialty: true, 
     }, 
