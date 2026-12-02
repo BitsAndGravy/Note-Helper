@@ -105,6 +105,7 @@ const fullDiagnosisList = [
     'hepatic encephalopathy',
     'heterozygous familial hypercholesterolemia [HeFH]',
     'histoplasmosis',
+    'homozygous familial hypercholesterolemia [HoFH]',
     'human immunodeficiency virus disease',
     'hyperglyceridemia',
     'hyperhidrosis',

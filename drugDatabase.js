@@ -1025,8 +1025,9 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     }, 
     {
-        drug: 'Repatha SureClick', 
+        drug: 'Repatha SureClick 140 mg/mL', 
         diagnosis: 'atherosclerosis',
+        altDiagnosis: 'hyperlipidemia',
         formulary: false,
         specialty: true,
     }, 
@@ -1053,6 +1054,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "Rhopressa eye drops", 
         diagnosis: "glaucoma",
         formulary: false,
+    }, 
+    {
+        drug: 'Rinvoq ER tablet', 
+        diagnosis: 'ulcerative colitis',
+        specialty: true,
     }, 
     {
         drug: "rivastigmine capsule", 
