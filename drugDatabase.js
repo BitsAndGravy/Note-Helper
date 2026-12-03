@@ -322,7 +322,7 @@ const drugDatabase = [ // for getQuantity()
     },  
     {
         drug: "dalfampridine ER tablet",
-        diagnosis: "MS", 
+        diagnosis: "multiple sclerosis", 
         specialty: true,
     },  
     {
@@ -793,6 +793,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: 'macitentan 10 mg tablet',
+        diagnosis: 'pulmonary hypertension',
+        specialty: true,
+    },  
+    {
         drug: "mesalamine 800 mg DR tablet", 
         diagnosis: "ulcerative colitis",
     },  
@@ -1019,6 +1024,12 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "Parkinson's disease",
     },
     {
+        drug: 'Recorlev 150 mg tablet',
+        diagnosis: "Cushing's syndrome",
+        formulary: false,
+        specialty: true,
+    },
+    {
         drug: "Relistor tablet", 
         diagnosis: "drug-induced constipation",
         altDiagnosis: "opioid-induced constipation",
@@ -1044,6 +1055,12 @@ const drugDatabase = [ // for getQuantity()
         drug: "Rexulti tablet",
         diagnosis: "major depressive disorder",
         altDiagnosis: "schizophrenia",
+    },
+    {
+        drug: 'Rezdiffra 80 mg tablet',
+        diagnosis: 'hepatic fibrosis',
+        formulary: false,
+        specialty: true,
     },
     {
         drug: "Rhofade cream", 
