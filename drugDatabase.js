@@ -435,6 +435,16 @@ const drugDatabase = [ // for getQuantity()
         specialty: true,
     },  
     {
+        drug: 'Entyvio pen',
+        diagnosis: 'ulcerative colitis',
+        specialty: true,
+    },  
+    {
+        drug: 'Entyvio pen 108 mg/0.68 mL',
+        diagnosis: 'ulcerative colitis',
+        specialty: true,
+    }, 
+    {
         drug: 'Envarsus XR tablet',
         diagnosis: 'transplant status',
         formulary: false,
@@ -695,6 +705,16 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
         specialty: true,
     },
+    {
+        drug: 'Kevzara pen',
+        diagnosis: 'polymyalgia rheumatica',
+        specialty: true, 
+    }, 
+    {
+        drug: 'Kevzara pen 200 mg/1.14 mL',
+        diagnosis: 'polymyalgia rheumatica',
+        specialty: true, 
+    }, 
     {
         drug: "lacosamide tablet",
         diagnosis: "partial (focal) seizures", 
