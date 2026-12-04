@@ -204,6 +204,18 @@ const drugDatabase = [ // for getQuantity()
         quantityLimitCriteria: true,
     }, 
     {
+        drug: 'Cablivi',
+        diagnosis: 'thrombotic microangiopathy', 
+        formulary: false,
+        specialty: true,
+    },  
+    {
+        drug: 'Cablivi kit 11 mg',
+        diagnosis: 'thrombotic microangiopathy', 
+        formulary: false,
+        specialty: true,
+    },  
+    {
         drug: "Cabtreo gel",
         diagnosis: "acne vulgaris", 
         formulary: false,
@@ -579,6 +591,11 @@ const drugDatabase = [ // for getQuantity()
     },  
     {
         drug: "Humira pen",
+        diagnosis: "Crohn's disease", 
+        specialty: true, 
+    },  
+    {
+        drug: "Humira pen 40 mg/0.4 mL",
         diagnosis: "Crohn's disease", 
         specialty: true, 
     },  
