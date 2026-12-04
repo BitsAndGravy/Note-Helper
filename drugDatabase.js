@@ -155,6 +155,12 @@ const drugDatabase = [ // for getQuantity()
         specialty: true, 
     },  
     {
+        drug: 'Bimzelx autoinjector 320 mg/2 mL',
+        diagnosis: 'hidradenitis suppurativa',
+        formulary: false,
+        specialty: true, 
+    }, 
+    {
         drug: "bismuth-metronidazole-tetracycline capsule",
         diagnosis: "H. pylori infection",
         altDiagnosis: "GERD", 
@@ -735,6 +741,18 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "heart failure", 
         quantityLimitCriteria: true,
         stepTherapy: true, 
+    },  
+    {
+        drug: 'Leqselvi tablet',
+        diagnosis: 'alopecia universalis', 
+        formulary: false, 
+        specialty: true,
+    },  
+    {
+        drug: 'Leqselvi tablet 8 mg',
+        diagnosis: 'alopecia universalis', 
+        formulary: false, 
+        specialty: true,
     },  
     {
         drug: "levothyroxine capsule",
