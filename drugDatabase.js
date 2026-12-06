@@ -221,15 +221,21 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     },  
     {
-        drug: "Caplyta capsule",
-        diagnosis: "major depressive disorder",
-        altDiagnosis: "bipolar disorder", 
-    },  
-    {
         drug: "calcipotriene ointment",
         diagnosis: "psoriasis vulgaris", 
         altDiagnosis: "acne vulgaris",
         formulary: false,
+    },  
+    {
+        drug: "Camzyos capsule",
+        diagnosis: "obstructive hypertrophic cardiomyopathy", 
+        formulary: false,
+        specialty: true,
+    },  
+    {
+        drug: "Caplyta capsule",
+        diagnosis: "major depressive disorder",
+        altDiagnosis: "bipolar disorder", 
     },  
     {
         drug: "Carbatrol ER capsule",
@@ -573,6 +579,11 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "T2DM",
         altDiagnosis: "T1DM", 
         formulary: false, 
+    },  
+    {
+        drug: "Harvoni tablet",
+        diagnosis: "chronic viral hepatitis C", 
+        specialty: true,
     },  
     {
         drug: "Hemangeol oral solution",
@@ -1537,8 +1548,18 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "keratoconjunctivitis sicca",
     }, 
     {
-        drug: "Xolair syringe",
+        drug: 'Xolair syringe',
         diagnosis: "idiopathic urticaria",
+        specialty: true, 
+    }, 
+    {
+        drug: 'Xolair syringe 150 mg/mL',
+        diagnosis: "idiopathic urticaria",
+        specialty: true, 
+    }, 
+    {
+        drug: 'Xolair autoinjector',
+        diagnosis: 'idiopathic urticaria',
         specialty: true, 
     }, 
     {

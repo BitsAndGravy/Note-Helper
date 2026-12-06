@@ -118,6 +118,7 @@ const fullDiagnosisList = [
 
     'idiopathic hypersomnia',
     'idiopathic urticaria',
+    'inflammatory polyarthropathy',
     'intestinal methanogen overgrowth (IMO)',
     'irritable bowel disease',
     'irritable bowel syndrome',
