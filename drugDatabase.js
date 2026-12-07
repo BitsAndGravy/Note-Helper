@@ -115,6 +115,12 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Avastin vial",
+        diagnosis: "central retinal vein occlusion", 
+        formulary: false,
+        specialty: true, 
+    },  
+    {
         drug: "Avsola vial",
         diagnosis: "psoriatic arthropathy", 
         specialty: true, 
@@ -132,6 +138,11 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "Baqsimi nasal spray",
         diagnosis: "T2DM",
+        formulary: false, 
+    },  
+    {
+        drug: "Baxfendy tablet",
+        diagnosis: "hypertension",
         formulary: false, 
     },  
     {
@@ -436,6 +447,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Egrifta 11.6 mg four-vial kit",
+        diagnosis: "HIV-associated lipodystrophy",
+        specialty: true, 
+    },  
+    {
         drug: "Emgality 100 mg pen",
         diagnosis: "migraine prophylaxis", 
     },  
@@ -499,12 +515,24 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     }, 
     {
-        drug: "Eucrisa ointment",
-        diagnosis: "dermatitis", 
-    },  
-    {
         drug: "eslicarbazepine tablet",
         diagnosis: "convulsions", 
+    },  
+    {
+        drug: "Eucrisa ointment",
+        diagnosis: "dermatitis", 
+    }, 
+    {
+        drug: "Evenity syringe",
+        diagnosis: "age-related osteoporosis",
+        formulary: false,
+        specialty: true, 
+    },   
+    {
+        drug: "Eylea syringe",
+        diagnosis: "retinal neovascularization",
+        formulary: false,
+        specialty: true, 
     },  
     {
         drug: "exemestane tablet",
@@ -797,6 +825,12 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "anesthesia of skin",
         formulary: false,
     }, 
+    {
+        drug: "Lipfendra tablet",
+        diagnosis: "hyperlipidemia",
+        formulary: false,
+        specialty: true,
+    },
     {
         drug: "liraglutide pen, Saxenda generic",
         diagnosis: "obesity",
