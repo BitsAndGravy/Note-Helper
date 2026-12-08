@@ -551,6 +551,11 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "tumor lysis syndrome",
     },  
     {
+        drug: "ferric carboxymaltose injection",
+        diagnosis: "iron deficiency anemia", 
+        formulary: false,
+    }, 
+    {
         drug: "fluorometholone eye drops",
         diagnosis: "dry eye disease", 
         altDiagnosis: 'keratoconjunctivitis sicca',
@@ -638,6 +643,18 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "Crohn's disease", 
         specialty: true, 
     },  
+    {
+        drug: "Hyrimoz pen",
+        diagnosis: "ankylosing spondylitis", 
+        formulary: false,
+        specialty: true, 
+    },  
+    {
+        drug: "Hyrimoz pen 40 mg/0.4 mL",
+        diagnosis: "ankylosing spondylitis", 
+        formulary: false,
+        specialty: true, 
+    },
     {
         drug: "Ibsrela tablet",
         diagnosis: "IBS-C", 
@@ -1091,6 +1108,24 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     },
     {
+        drug: "Procrit vial",
+        diagnosis: "anemia",
+        formulary: false,
+        specialty: true,
+    },
+    {
+        drug: "Procrit vial 40,000 units per mL",
+        diagnosis: "anemia",
+        formulary: false,
+        specialty: true,
+    },
+    {
+        drug: "Prolia syringe",
+        diagnosis: "age-related osteoporosis",
+        formulary: false,
+        specialty: true,
+    },
+    {
         drug: "prucalopride tablet",
         diagnosis: "constipation",
         formulary: false,
@@ -1218,6 +1253,12 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     }, 
     {
+        drug: "sildenafil 20 mg tablet", 
+        diagnosis: "pulmonary arterial hypertension",
+        altDiagnosis: 'male erectile dysfunction',
+        specialty: true,
+    }, 
+    {
         drug: "sitagliptin tablet", 
         diagnosis: "T2DM",
         formulary: false,
@@ -1229,6 +1270,16 @@ const drugDatabase = [ // for getQuantity()
     }, 
     {
         drug: "Skyrizi pen", 
+        diagnosis: "psoriasis vulgaris",
+        specialty: true,
+    }, 
+    {
+        drug: "Skyrizi syringe", 
+        diagnosis: "psoriasis vulgaris",
+        specialty: true,
+    }, 
+    {
+        drug: "Skyrizi syringe 150 mg/mL", 
         diagnosis: "psoriasis vulgaris",
         specialty: true,
     }, 
@@ -1307,6 +1358,16 @@ const drugDatabase = [ // for getQuantity()
     }, 
     {
         drug: "Taltz pen", 
+        diagnosis: "psoriatic arthropathy",
+        specialty: true, 
+    }, 
+    {
+        drug: "Taltz syringe", 
+        diagnosis: "psoriatic arthropathy",
+        specialty: true, 
+    }, 
+    {
+        drug: "Taltz syringe 80 mg/mL", 
         diagnosis: "psoriatic arthropathy",
         specialty: true, 
     }, 
