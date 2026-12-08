@@ -5,6 +5,12 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Acthar Selfject",
+        diagnosis: "rheumatoid arthritis", 
+        formulary: false, 
+        specialty: true,
+    },  
+    {
         drug: 'adalimumab',
         diagnosis: "Crohn's disease", 
         formulary: false,
@@ -81,6 +87,18 @@ const drugDatabase = [ // for getQuantity()
         drug: "Arazlo lotion",
         diagnosis: "acne vulgaris", 
         formulary: false, 
+    },  
+    {
+        drug: 'Arikayce vial',
+        diagnosis: 'pulmonary mycobacterium avium complex (MAC) infection', 
+        formulary: false, 
+        specialty: true,
+    },  
+    {
+        drug: 'Arikayce vial 590 mg/8.4 mL',
+        diagnosis: 'pulmonary mycobacterium avium complex (MAC) infection', 
+        formulary: false, 
+        specialty: true,
     },  
     {
         drug: "armodafinil tablet",
@@ -1020,6 +1038,11 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "hyperlipidemia",
         altDiagnosis: "hypercholesterolemia", 
         formulary: false, 
+    }, 
+    {
+        drug: 'Nintedanim capsule',
+        diagnosis: 'pulmonary fibrosis',
+        specialty: true, 
     }, 
     {
         drug: 'Nucala 100 mg/mL auto-injector',
