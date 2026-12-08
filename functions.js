@@ -166,6 +166,7 @@ const fullDiagnosisList = [
     'pure hypercholesterolemia',
 
     'radiculopathy',
+    'relapsing-remitting multiple sclerosis',
     'restless legs syndrome',
     'rhinophyma',
     'rhinitis',

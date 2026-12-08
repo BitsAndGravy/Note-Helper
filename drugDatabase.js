@@ -121,6 +121,11 @@ const drugDatabase = [ // for getQuantity()
         specialty: true, 
     },  
     {
+        drug: "Avonex syringe",
+        diagnosis: "multiple sclerosis", 
+        specialty: true, 
+    },  
+    {
         drug: "Avsola vial",
         diagnosis: "psoriatic arthropathy", 
         specialty: true, 
@@ -613,6 +618,18 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "T1DM", 
         formulary: false, 
     },  
+    {
+        drug: 'Hadlima syringe',
+        diagnosis: 'psoriasis vulgaris', 
+        formulary: false,
+        specialty: true,
+    },  
+    {
+        drug: 'Hadlima syringe 40 mg/0.8 mL',
+        diagnosis: 'psoriasis vulgaris', 
+        formulary: false,
+        specialty: true,
+    }, 
     {
         drug: "Harvoni tablet",
         diagnosis: "chronic viral hepatitis C", 
