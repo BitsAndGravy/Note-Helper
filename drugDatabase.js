@@ -5,6 +5,18 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Actemra vial",
+        diagnosis: "rheumatoid arthritis", 
+        formulary: false, 
+        specialty: true,
+    },  
+    {
+        drug: "Actemra vial 200 mg/10 mL",
+        diagnosis: "rheumatoid arthritis", 
+        formulary: false, 
+        specialty: true,
+    },  
+    {
         drug: "Acthar Selfject",
         diagnosis: "rheumatoid arthritis", 
         formulary: false, 
@@ -120,6 +132,11 @@ const drugDatabase = [ // for getQuantity()
     },  
     {
         drug: "Austedo capsule",
+        diagnosis: "tardive dyskinesia", 
+        specialty: true,
+    }, 
+    {
+        drug: "Austedo tablet",
         diagnosis: "tardive dyskinesia", 
         specialty: true,
     }, 
@@ -599,6 +616,12 @@ const drugDatabase = [ // for getQuantity()
         drug: "Focalin Xr capsule",
         diagnosis: "ADHD", 
         formulary: false, 
+    },  
+    {
+        drug: "Forteo pen",
+        diagnosis: "age-related osteoporosis", 
+        formulary: false, 
+        specialty: true,
     },  
     {
         drug: "Foundayo tablet",
@@ -1683,6 +1706,11 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "allergic rhinitis",
         altDiagnosis: "chronic pansinusitis",
         formulary: false,
+    }, 
+    {
+        drug: "Xiaflex vial",
+        diagnosis: 'induration of penis plastica',
+        altDiagnosis: "keratoconjunctivitis sicca",
     }, 
     {
         drug: "Xifaxan tablet",

@@ -125,6 +125,8 @@ const fullDiagnosisList = [
     'irritable bowel syndrome-constipation',
     'irritant contact dermatitis',
 
+    'juvenile rheumatoid polyarthritis',
+
     'localization-related (focal) (partial) epilepsy',
 
     'male hypogonadism',
