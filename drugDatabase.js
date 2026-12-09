@@ -455,6 +455,12 @@ const drugDatabase = [ // for getQuantity()
         specialty: true, 
     },  
     {
+        drug: "Dupixent pen 300 mg/2 mL",
+        diagnosis: "eosinophilic esophagitis", 
+        altDiagnosis: 'atopic dermatitis',
+        specialty: true, 
+    }, 
+    {
         drug: 'Dupixent syringe 300 mg/2 mL',
         diagnosis: 'atopic dermatitis', 
         specialty: true, 
@@ -1040,7 +1046,7 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     }, 
     {
-        drug: 'Nintedanim capsule',
+        drug: 'Nintedanib capsule',
         diagnosis: 'pulmonary fibrosis',
         specialty: true, 
     }, 
@@ -1311,6 +1317,12 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "Skyrizi pen", 
         diagnosis: "psoriasis vulgaris",
+        specialty: true,
+    }, 
+    {
+        drug: "Skyrizi pen 150 mg/mL", 
+        diagnosis: "psoriasis vulgaris",
+        altDiagnosis: 'arthropathic psoriasis',
         specialty: true,
     }, 
     {
