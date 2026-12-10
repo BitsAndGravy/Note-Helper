@@ -320,6 +320,12 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "T1DM", 
     },    
     {
+        drug: "Cibinqo tablet",
+        diagnosis: 'atopic dermatitis',
+        formulary: false, 
+        specialty: true,
+    },  
+    {
         drug: "cinacalcet tablet",
         diagnosis: "hyperparathyroidism", 
         altDiagnosis: "hypercalcemia",
@@ -1105,6 +1111,12 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Orencia vial", 
+        diagnosis: "rheumatoid arthritis",
+        formulary: false,
+        specialty: true,
+    },
+    {
         drug: "Orilissa tablet", 
         diagnosis: "endometriosis",
     },
@@ -1710,7 +1722,8 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "Xiaflex vial",
         diagnosis: 'induration of penis plastica',
-        altDiagnosis: "keratoconjunctivitis sicca",
+        formulary: false,
+        specialty: true,
     }, 
     {
         drug: "Xifaxan tablet",
