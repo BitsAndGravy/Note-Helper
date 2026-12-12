@@ -402,8 +402,16 @@ input[type=text] {
     padding: 10px 10px 20px 10px;
 }
 
+.padding-right-4 {
+    padding-right: 4px;
+}
+
 .padding-right-5 {
     padding-right: 5px;
+}
+
+.padding-right-7 {
+    padding-right: 7px;
 }
 
 .padding-right-10 {
@@ -564,7 +572,7 @@ ul li a:active {
 }
 
 .width-select-input {
-    width: 160px;
+    width: 163px;
     padding-right: 4px;
 }
 
