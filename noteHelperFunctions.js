@@ -497,12 +497,23 @@ function copyDenialLanguage() {
                 editArea.focus();
                 editBtn.textContent = 'Done';
                 isEditing = true;
+
+                // Disable so unable to copy while editing
+                copyBtn.style.backgroundColor = '#738C9C'
+                copyBtn.style.color = '#c9c9c9';
+                copyBtn.disabled = true;
+
             } else {
                 // Save changes: replace <textarea> back with <p>
                 paragraphText.textContent = editArea.value;
                 editArea.replaceWith(paragraphText);
                 editBtn.textContent = 'Edit';
                 isEditing = false;
+
+                // Enable to copy after saving 
+                copyBtn.style.backgroundColor = '';
+                copyBtn.style.color = '';
+                copyBtn.disabled = false;
             }
         });
 

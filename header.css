@@ -700,7 +700,16 @@ ul li a:active {
 
     .btn-group { display: flex; gap: 0.5rem; margin-top: 0.5rem; }
     .btn-group button { border: none; color: white; cursor: pointer; border-radius: 4px; padding: 0.4rem 0.8rem; }
+
     .copy-btn { background: #3498db; }
+        .copy-btn:hover { background: #2a7aaf; }
+        .copy-btn:active { background: #1f5b83; }
+
     .edit-btn { background: #f39c12; }
-    .delete-btn { background: #e74c3c; }
+        .edit-btn:hover { background: #db8c10; }
+        .edit-btn:active { background: #c27d0e; }
+        
+    .delete-btn { background: #e74c3c; margin-top: 0; }
+        .delete-btn:hover { background: #b93d30; }
+
     .edit-textarea { width: 100%; box-sizing: border-box; margin: 0.75rem 0; font-family: inherit; }
