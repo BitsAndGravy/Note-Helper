@@ -383,30 +383,7 @@ function copyDenialLanguage() {
     animateText('copyDenialLanguageTextAnimation');
 }
 
-// When calendar open, change dates shown based on whether 'denied on' checked or 'reopened on' checked
-function updateShownDates() {
-    let deniedOn = document.getElementById('deniedOn');
-    let daysAgo = document.getElementById('daysAgo');
-    let daysAfter = document.getElementById('daysAfter');
-
-    if (deniedOn.checked) {
-        daysAfter.classList.add('showContent');
-        daysAfter.classList.remove('hideContent');
-
-        daysAgo.classList.add('hideContent');
-        daysAgo.classList.remove('showContent');
-    } else {
-        daysAgo.classList.add('showContent');
-        daysAgo.classList.remove('hideContent');
-
-        daysAfter.classList.add('hideContent');
-        daysAfter.classList.remove('showContent');
-    }
-}
-
-/* || New saved notes functions */
-
-       
+/* || Note history */
     const container = document.getElementById('saved-notes-container');
 
     function getFormattedTimestamp() {

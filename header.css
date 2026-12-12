@@ -490,6 +490,30 @@ section p { white-space: pre-wrap; }
     font-size: 1.25rem !important;
 }
 
+table {
+    width: 450px;
+}
+
+th {
+    background-color: var(--header-background);
+    color: var(--heading-text);
+}
+
+th, td {
+    padding: 8px;
+}
+
+tr:nth-child(even) {
+    background-color: var(--body-primary-color);
+}
+
+tr:hover {
+    background-color: var(--button-hover);
+    color: var(--body-primary-color);
+}
+
+
+
 .text-sm {
     font-size: .8rem;
 }

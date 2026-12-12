@@ -573,7 +573,7 @@
     --footer-background: var(--header-background);
     --body-primary-color: #896fb9;
     --body-secondary-color: #6e5994;
-    --body-border-color: var(--button-hover);
+    --body-border-color: #96ffc5;
     --body-gradient: #6b65a3, var(--body-primary-color), #ab84cf;
     --shadow: #00000086;
     

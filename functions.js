@@ -853,46 +853,36 @@ function showQuantity() {
     appealDenialLanguageTypeUpdate();
 }
 
-/*
-function removeSelection(name) {
-    let list = [];
 
-    if (name === 'reject') {
-        list = [
-            'standardPA', 
-            'nonFormulary',
-            'quantityLimit',
-        ];
-    }
-
-    for (i = 0; i < list.length; i++) {
-        document.getElementById(list[i]).checked = false;
-    } 
-    showQuantity();
-}
-    */
-
-    // When info button for case type selected, show date table (help determine eligibility for reopening, appeal, etc). Not sure how to make it work with showDates.
+    // When Calendar button or reset button clicked, show date table with today's date (help determine eligibility for reopening, appeal, etc). Not sure how to make it work with showDates.
     function processDates() {
-        let todayDate = new Date();
-
         // Today's date
+        let todayDate = new Date();
         let todayDateClean = formatDateClean(todayDate);
-        document.getElementById('selected-day-ago').innerText = todayDateClean;
 
-        // Days ago
-        let reopeningDatePast = formatDateClean(todayDate.subtractBusinessDays(7));
-        document.getElementById('sevenBusinessDaysAgo').innerText = reopeningDatePast;
+        // Reopening dates
+            // start date
+            let reopeningStart = formatDateClean(todayDate.subtractBusinessDays(7));
+            document.getElementById('reopening-start-date').innerText = reopeningStart;
 
-        let appealDatePast = formatDateClean(todayDate.subtractDays(60));
-        document.getElementById('sixtyDaysAgo').innerText = appealDatePast;
+            // end date
+            document.getElementById('reopening-end-date').innerText = todayDateClean;
 
-        // Days after
-        let reopeningDateFuture = formatDateClean(todayDate.addBusinessDays(7));
-        document.getElementById('sevenBusinessDaysAfter').innerText = reopeningDateFuture;
+        // Appeal 60 dates
+            // start date
+            let appeal60start = formatDateClean(todayDate.subtractDays(60));
+            document.getElementById('appeal-60-start-date').innerText = appeal60start;
 
-        let appealDateFuture = formatDateClean(todayDate.addDays(60));
-        document.getElementById('sixtyDaysAfter').innerText = appealDateFuture;
+            // end date
+            document.getElementById('appeal-60-end-date').innerText = todayDateClean;
+
+        // Appeal 180 dates
+            // start date
+            let appeal180start = formatDateClean(todayDate.subtractDays(180));
+            document.getElementById('appeal-180-start-date').innerText = appeal180start;
+
+            // end date
+            document.getElementById('appeal-180-end-date').innerText = todayDateClean;
     }
 
     // When date on calendar selected, recalculate days.
@@ -900,32 +890,62 @@ function removeSelection(name) {
         
         // Selected day
         let selectedDate = new Date(calendarDate);
-
-        
         let selectedDateClean = formatDateClean(selectedDate);
-        /* waiting to try out for 'reopened on' section of calendar
 
-        let selectedDateSpans = document.querySelectorAll('.selected-day');
-        selectedDateSpans.forEach(span => {
-                span.value = selectedDateClean;
-        });
-        */
-        
-        document.getElementById('selected-day-ago').innerText = selectedDateClean;
+        let startDate = document.getElementById('startDate');
 
-        // Days ago
-        let reopeningDatePast = formatDateClean(selectedDate.subtractBusinessDays(7));
-        document.getElementById('sevenBusinessDaysAgo').innerText = reopeningDatePast;
+        // Start date selected 
+        if(startDate.checked) {
+            // Reopening dates
+                // start date
+                document.getElementById('reopening-start-date').innerText = selectedDateClean;
 
-        let appealDatePast = formatDateClean(selectedDate.subtractDays(60));
-        document.getElementById('sixtyDaysAgo').innerText = appealDatePast;
+                // end date
+                let reopeningEnd = formatDateClean(selectedDate.addBusinessDays(7));
+                document.getElementById('reopening-end-date').innerText = reopeningEnd;
 
-        // Days after
-        let reopeningDateFuture = formatDateClean(selectedDate.addBusinessDays(7));
-        document.getElementById('sevenBusinessDaysAfter').innerText = reopeningDateFuture;
+            // Appeal 60 dates
+                // start date
+                document.getElementById('appeal-60-start-date').innerText = selectedDateClean;
 
-        let appealDateFuture = formatDateClean(selectedDate.addDays(60));
-        document.getElementById('sixtyDaysAfter').innerText = appealDateFuture;
+                // end date
+                let appeal60end = formatDateClean(selectedDate.addDays(60));
+                document.getElementById('appeal-60-end-date').innerText = appeal60end;
+
+            // Appeal 180 dates
+                // start date
+                document.getElementById('appeal-180-start-date').innerText = selectedDateClean;
+
+                // end date
+                let appeal180end = formatDateClean(selectedDate.addDays(180));
+                document.getElementById('appeal-180-end-date').innerText = appeal180end;
+
+        // End date selected
+        } else {
+            // Reopening dates
+                // start date
+                let reopeningStart = formatDateClean(selectedDate.subtractBusinessDays(7));
+                document.getElementById('reopening-start-date').innerText = reopeningStart;
+
+                // end date
+                document.getElementById('reopening-end-date').innerText = selectedDateClean;
+
+            // Appeal 60 dates
+                // start date
+                let appeal60start = formatDateClean(selectedDate.subtractDays(60));
+                document.getElementById('appeal-60-start-date').innerText = appeal60start;
+
+                // end date
+                document.getElementById('appeal-60-end-date').innerText = selectedDateClean;
+
+            // Appeal 180 dates
+                // start date
+                let appeal180start = formatDateClean(selectedDate.subtractDays(180));
+                document.getElementById('appeal-180-start-date').innerText = appeal180start;
+
+                // end date
+                document.getElementById('appeal-180-end-date').innerText = selectedDateClean;
+        }
     }
 
     // Prefill IRO due date with 3 business days from today at 5pm EST.
