@@ -533,7 +533,7 @@ function updateShownDates() {
         const deleteBtn = document.createElement('button');
         deleteBtn.textContent = 'Remove';
         deleteBtn.className = 'delete-btn';
-        deleteBtn.addEventListener('click', () => newSection.remove());
+        deleteBtn.addEventListener('click', () => sectionContainer.remove());
 
         // 4. Assemble and prepend to the top of the container
         btnGroup.append(copyBtn, editBtn, deleteBtn);
