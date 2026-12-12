@@ -514,16 +514,16 @@ function updateShownDates() {
                 editArea = document.createElement('textarea');
                 editArea.className = 'edit-textarea';
                 editArea.rows = 4;
-                editArea.value = paragraph.textContent;
+                editArea.value = paragraphText.textContent;
 
-                paragraph.replaceWith(editArea);
+                paragraphText.replaceWith(editArea);
                 editArea.focus();
                 editBtn.textContent = 'Done';
                 isEditing = true;
             } else {
                 // Save changes: replace <textarea> back with <p>
-                paragraph.textContent = editArea.value;
-                editArea.replaceWith(paragraph);
+                paragraphText.textContent = editArea.value;
+                editArea.replaceWith(paragraphText);
                 editBtn.textContent = 'Edit';
                 isEditing = false;
             }
