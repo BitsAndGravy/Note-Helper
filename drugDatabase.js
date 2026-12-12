@@ -1102,6 +1102,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: 'Olumiant tablet', 
+        diagnosis: 'alopecia areata',
+        specialty: true, 
+    },  
+    {
         drug: "omega-3 ethyl esters capsule",
         diagnosis: "hyperlipidemia", 
         altDiagnosis: "pure hyperglyceridemia",
@@ -1281,6 +1286,12 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: 'Rezdiffra 80 mg tablet',
         diagnosis: 'hepatic fibrosis',
+        formulary: false,
+        specialty: true,
+    },
+    {
+        drug: 'Rhapsido tablet',
+        diagnosis: 'urticaria',
         formulary: false,
         specialty: true,
     },
