@@ -253,7 +253,7 @@ h3 {
 .heading {
     background-color: var(--header-background);
     padding-left: 10px;
-    height: 45px;
+    min-height: 45px;
     border-radius: 18px 18px 0 0; /* Rounded on top to match border, flat on bottom */
     color: var(--heading-text); 
 }
