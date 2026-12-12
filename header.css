@@ -43,12 +43,10 @@ a.color-heading-text {
 
 .appealTextarea {
     width: 408px;
-    margin-bottom: 5px;
 }
 
 .appeal-textarea-single-line {
     min-height: 1rem; /* default number of lines to start with */
-    width: 390px;
 }
 
 /* Adjust size of the large textarea inputs, i.e. authorizations, claims, clinicals, conclusion. */
@@ -359,6 +357,10 @@ input[type=text] {
     justify-content: space-evenly;
 }
 
+.margin-5 {
+    margin-top: 5px;
+}
+
 .margin-r-10 {
     margin-right: 10px;
 }
@@ -535,6 +537,11 @@ ul li a:active {
 
 .width-162 {
     width: 162px;
+}
+
+.width-select-input {
+    width: 160px;
+    padding-right: 4px;
 }
 
 .width-full {
