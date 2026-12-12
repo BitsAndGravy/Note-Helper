@@ -158,6 +158,7 @@ const fullDiagnosisList = [
     'PCOS',
     'psychophysiologic insomnia',
     'polycystic ovarian syndrome',
+    'polyp of nasal cavity',
     'polyphagia',
     'post-inflammatory hyperpigmentation',
     'postmenopausal atrophic vaginitis',

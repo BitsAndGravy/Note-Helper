@@ -504,11 +504,7 @@ const drugDatabase = [ // for getQuantity()
         specialty: true, 
     },  
     {
-        drug: "Emgality 100 mg pen",
-        diagnosis: "migraine prophylaxis", 
-    },  
-    {
-        drug: "Emgality 120 mg pen",
+        drug: "Emgality pen",
         diagnosis: "migraine prophylaxis", 
     },  
     {
@@ -520,6 +516,16 @@ const drugDatabase = [ // for getQuantity()
         drug: "Emverm chewable tablet",
         diagnosis: "roundworm",
         altDiagnosis: "whipworm", 
+    },  
+    {
+        drug: 'Enbrel SureClick',
+        diagnosis: 'rheumatoid arthritis',
+        specialty: true,
+    },  
+    {
+        drug: 'Enbrel SureClick 50 mg/mL',
+        diagnosis: 'rheumatoid arthritis',
+        specialty: true,
     },  
     {
         drug: 'Enbrel syringe',
