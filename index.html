@@ -241,41 +241,18 @@
                                 <!-- Dates show when button clicked -->
                                 <div id="datesDiv" class="hideContent overflow-hidden">
                                     <div class="border-only background-color-secondary padding-10">
-                                        <!-- Dates -->
-                                        <div>
-                                            <div>Find the eligibility window for a reopening or appeal.</div>
-                                            
-
-                                            <br>
-
-                                            <table>
-                                                <tr>
-                                                    <th>Case type</th>
-                                                    <th>Start date</th>
-                                                    <th>End date</th>
-                                                </tr>
-                                                <tr>
-                                                    <td>Reopening</td>
-                                                    <td id="reopening-start-date">start</td>
-                                                    <td id="reopening-end-date">end</td>
-                                                </tr>
-                                                <tr>
-                                                    <td>60-day appeal</td>
-                                                    <td id="appeal-60-start-date">start</td>
-                                                    <td id="appeal-60-end-date">end</td>
-                                                </tr>
-                                                <tr>
-                                                    <td>180-day appeal</td>
-                                                    <td id="appeal-180-start-date">start</td>
-                                                    <td id="appeal-180-end-date">end</td>
-                                                </tr>
-                                            </table>                                            
-                                        </div>
-
-                                        <br>
+                                        
+                                        
 
                                         <!-- Calendar -->
                                         <div class="bigTextarea">
+                                            <div>
+                                                <div><strong>Find the eligibility window for a reopening or appeal.</strong></div>
+                                                <div>Choose the start date (i.e. date initial case denied) or the end date (i.e. date the second request was received).</div>
+                                            </div>
+
+                                            <br>
+
                                             <div class="flex justify-center">
                                                 <div id="dateTypeSelection" class="button-group" onchange="updateShownDates()">
                                                     <input
@@ -323,6 +300,37 @@
                                                 </div>
                                             </div>
                                         </div>
+
+                                        <!-- Dates table -->
+                                        <div>
+                                            <br>
+                                            <div class="table-container">
+                                                <table>
+                                                    <tr>
+                                                        <th>Case type</th>
+                                                        <th>Start date</th>
+                                                        <th>End date</th>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Reopening</td>
+                                                        <td id="reopening-start-date">start</td>
+                                                        <td id="reopening-end-date">end</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>60-day appeal</td>
+                                                        <td id="appeal-60-start-date">start</td>
+                                                        <td id="appeal-60-end-date">end</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>180-day appeal</td>
+                                                        <td id="appeal-180-start-date">start</td>
+                                                        <td id="appeal-180-end-date">end</td>
+                                                    </tr>
+                                                </table>   
+                                            </div>
+                                        </div>
+
+                                        <br>
                                         
                                     </div>
                                 </div>

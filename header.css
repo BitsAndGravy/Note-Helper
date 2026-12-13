@@ -500,12 +500,20 @@ section p { white-space: pre-wrap; }
 
 table {
     width: 450px;
+    border-radius: 5px;
 }
 
 table, th, td {
     border: none;
     border-collapse: collapse; /* Removes default spacing between cells */
 }
+
+.table-container {
+    border: 1px solid (--header-background);
+    border-radius: 10px;
+    overflow: hidden; /* Clips inner table corners */
+    width: fit-content;
+  }
 
 th {
     background-color: var(--header-background);
