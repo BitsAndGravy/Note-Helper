@@ -502,6 +502,11 @@ table {
     width: 450px;
 }
 
+table, th, td {
+    border: none;
+    border-collapse: collapse; /* Removes default spacing between cells */
+}
+
 th {
     background-color: var(--header-background);
     color: var(--heading-text);
