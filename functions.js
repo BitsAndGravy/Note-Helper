@@ -455,6 +455,7 @@ function resetForm() { // After clicking the Reset button
     document.getElementById('appealForm').reset();
     document.getElementById('iroForm').reset();
 
+    calculateIROdueDate(); // Reset hint text for IRO due date builder
     resetCalendar();
     resetThemeSelectSelection(); // Sets themeSelect to current theme (resets when form clears)
     buildIROnote(); // Reset preview text
@@ -1251,9 +1252,14 @@ function calculateIROdueDate() {
 
             iro.value = formattedIROdue;
 
-        // Invalid date
+        // Condition 5: Blank entry
+        } else if(document.getElementById('tatDueDate').value === '') {
+            iroSpan.innerText = 'Click "Get IRO due date" to see IRO Submission Type\n'
+            iroSpan.innerText += 'Enter TAT date as MM-DD-YYYY, HH:MM'
+
+        // All else: Invalid date
         } else {
-            iro.value = 'Error. MM-DD-YYYY, HH:MM'
+            iroSpan.innerText = 'Error. Enter TAT date as MM-DD-YYYY, HH:MM'
         }
 }
 
@@ -1281,11 +1287,6 @@ function calculateIROdueDate() {
         function hoursApartExcludingWeekends(date1, date2) {
             let d1 = new Date(date1);
             let d2 = new Date(date2);
-
-            // Ensure d1 is always the earlier date
-            if (d1 > d2) {
-                [d1, d2] = [d2, d1];
-            }
 
             let totalMsWithoutWeekends = 0;
             let current = new Date(d1);
