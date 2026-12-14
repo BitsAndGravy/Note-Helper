@@ -358,10 +358,9 @@ function checkForm() { // Used for the Save button. checks if age input is fille
                         // Nothing selected
                         '[no reject selected]. ';
 
-
-            // textOutput += `Provider response led to ${form.qset.checked ? 'approval' : 'denial'}. \n`;
             textOutput += `Qset ${form.qsetResult.value}.\n`
             
+            /* switching to toggle for gender
             // Gender, age, date joined.
             let gender = form.elements.gender.value;
             textOutput += gender || '';
@@ -377,7 +376,12 @@ function checkForm() { // Used for the Save button. checks if age input is fille
                     '. '    
                     // If none, blank.
                     : '';   
+            */
 
+            // Gender, age, date joined.
+            let gender = form.gender.checked ? 'Male' : 'Female';
+            textOutput += gender;
+            textOutput += form.age.value ? ` age ${form.age.value}. ` : '. ';
             textOutput += `Joined plan ${form.member.value || '[member date]'}.\n\n`;
 
         // HISTORY heading
