@@ -509,7 +509,7 @@ table, th, td {
 }
 
 .table-container {
-    border: 1px solid (--header-background);
+    border: 1px solid var(--header-background);
     border-radius: 10px;
     overflow: hidden; /* Clips inner table corners */
     width: fit-content;
