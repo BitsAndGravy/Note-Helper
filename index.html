@@ -249,10 +249,9 @@
                                                 <div>Choose the start date (i.e. date initial case denied) or the end date (i.e. date the second request was received).</div>
                                             </div>
 
-                                            <br>
-
+                                            <!--<br>
                                             <div class="flex justify-center">
-                                                <div id="dateTypeSelection" class="button-group" onchange="updateShownDates()">
+                                                <div id="dateTypeSelection" class="button-group">
                                                     <input
                                                         type="radio"
                                                         id="startDate"
@@ -268,6 +267,14 @@
                                                         name="dateDeniedType">
                                                         <label for="reopenedOn">End date</label>
                                                 </div>
+                                            </div>-->
+
+                                            <div class="flex justify-center">
+                                                <input type="checkbox" id="startDate" class="toggleCheckbox"/>
+                                                    <label for="startDate" class="toggleContainer">
+                                                        <div>Start date</div>   
+                                                        <div>End date</div>
+                                                    </label>
                                             </div>
 
                                             <div class="calendar-general">
@@ -299,7 +306,7 @@
                                             </div>
                                         </div>
 
-                                        <!-- Dates table -->
+                                        <!-- Dates table: Dates controlled by showDates() function per an event listener on each date -->
                                         <div>
                                             <br>
                                             <div class="table-container">
@@ -341,9 +348,10 @@
 
                         <!-- Part 2: The middle bar-->
                         <div class="background-color-secondary border-color-1 padding-5-10-10-10">
+                                <!--<div class="flex align-center">    for toggle as input-->
                                 <label for="gender">12.</label> 
                                 
-                                <!--
+                                
                                     <input 
                                         type="radio" 
                                         id="female" 
@@ -358,10 +366,10 @@
                                         value="Male"
                                         name="gender">
                                     <label for="male">Male</label>
-                        -->
+                        
                         
                                     
-                                    <input type="checkbox" id="gender" class="toggleCheckbox" />
+                                    <!--<input type="checkbox" id="gender" class="toggleCheckbox" />
                                         <label for="gender" class='toggleContainer'>
                                         <div>Female</div>   
                                         <div>Male</div>
@@ -369,6 +377,7 @@
                                     
                                 
                                 
+                                </div>-->
                                 <br>
 
                                 <label for="age">13.</label>
@@ -947,173 +956,11 @@
 <!-- Save history -->
 <div id="saved-notes-container"></div> 
 
-
-
-
-
-
-
-<!-- Note 1 // Old saved notes area
-    <div class="container" id="noteOneBody">
-        <div class="heading align-center flex sticky-heading">
-            <H3>Saved note #1</H3>
-        </div>
-
-        //un-editable span shown by default. Hides when Edit button clicked. Reappears with Cancel or Save button. 
-        <div id="noteOneText" class="background-color-primary padding-5-10-10-10">
-            <span id="noteOne">
-                Note will appear here once saved.
-                <br>
-                <br>
-            </span>
-        </div>
-
-        //Textarea hidden initially. Shon when Edit clicked.
-        <div id="noteOneEdit" class="background-color-primary padding-5-10-10-10 display-none">
-            <textarea 
-                id="editnoteOne"
-                class="bigTextarea editTextarea"
-                placeholder="nothing to edit"></textarea>
-            <br>
-        </div>
-
-        <div class="footing">
-            <button 
-                type="button" 
-                id="noteOneSaveButton" 
-                onclick="saveThis('noteOne')"
-                >Save</button> //Always shown
-
-            <button 
-                type="button" 
-                id="noteOneEditButton"
-                onclick="editButton('noteOne')"
-                >Edit</button>    
-
-            <button 
-                type="button" 
-                id="noteOneCancelButton"
-                class="display-none" 
-                onclick="cancelButton('noteOne')"
-                >Cancel</button>
-
-            <span 
-                id="noteOneSaved" 
-                class="hideStart"
-                >Copied to clipboard</span> //Text shows when save clicked
-        </div>
-    </div>
-    <br>
-
-<//Note 2-
-    <div class="container" id="noteTwoBody">
-        <div class="heading align-center flex sticky-heading">
-            <H3>Saved note #2</H3>
-        </div>
-
-        <//un-editable span shown by default. Hides when Edit button clicked. Reappears with Cancel or Save button. 
-        <div id="noteTwoText" class="background-color-primary padding-5-10-10-10">
-            <span id="noteTwo">
-                Note will appear here once saved.
-                <br>
-                <br>
-            </span>
-        </div>
-
-        //Textarea hidden initially. Shon when Edit clicked.
-        <div id="noteTwoEdit" class="background-color-primary padding-5-10-10-10 display-none">
-            <textarea 
-                id="editnoteTwo"
-                class="bigTextarea editTextarea"
-                placeholder="nothing to edit"></textarea>
-            <br>
-        </div>
-
-        <div class="footing">
-            <button 
-                type="button" 
-                id="noteTwoSaveButton" 
-                onclick="saveThis('noteTwo')"
-                >Save</button> //Always shown
-
-            <button 
-                type="button" 
-                id="noteTwoEditButton"
-                onclick="editButton('noteTwo')"
-                >Edit</button>    
-
-            <button 
-                type="button" 
-                id="noteTwoCancelButton"
-                class="display-none" 
-                onclick="cancelButton('noteTwo')"
-                >Cancel</button>
-
-            <span 
-                id="noteTwoSaved" 
-                class="hideStart"
-                >Copied to clipboard</span> //Text shows when save clicked
-        </div>
-    </div>
-    <br>
-
-//Note 3 new
-    <div class="container" id="noteThreeBody">
-        <div class="heading align-center flex sticky-heading">
-            <H3>Saved note #3</H3>
-        </div>
-
-        //un-editable span shown by default. Hides when Edit button clicked. Reappears with Cancel or Save button. 
-        <div id="noteThreeText" class="background-color-primary padding-5-10-10-10">
-            <span id="noteThree">
-                Note will appear here once saved.
-                <br>
-                <br>
-            </span>
-        </div>
-
-        //Textarea hidden initially. Shon when Edit clicked.
-        <div id="noteThreeEdit" class="background-color-primary padding-5-10-10-10 display-none">
-            <textarea 
-                id="editnoteThree"
-                class="bigTextarea editTextarea"
-                placeholder="nothing to edit"></textarea>
-            <br>
-        </div>
-
-        <div class="footing">
-            <button 
-                type="button" 
-                id="noteThreeSaveButton" 
-                onclick="saveThis('noteThree')"
-                >Save</button> //Always shown
-
-            <button 
-                type="button" 
-                id="noteThreeEditButton"
-                onclick="editButton('noteThree')"
-                >Edit</button>    
-
-            <button 
-                type="button" 
-                id="noteThreeCancelButton"
-                class="display-none" 
-                onclick="cancelButton('noteThree')"
-                >Cancel</button>
-
-            <span 
-                id="noteThreeSaved" 
-                class="hideStart"
-                >Copied to clipboard</span> //Text shows when save clicked
-        </div>
-    </div>
-    <br>-->
-
 <script>
         const monthYearDisplay = document.getElementById('month-year-display');
         const daysContainer = document.getElementById('days-container');
         const prevBtn = document.getElementById('prev-btn');
-        const todayBtn = document.getElementById('today-btn')
+        const todayBtn = document.getElementById('today-btn');
         const nextBtn = document.getElementById('next-btn');
 
         const months = [

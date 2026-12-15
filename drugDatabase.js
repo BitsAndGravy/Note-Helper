@@ -598,6 +598,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Fasenra pen",
+        diagnosis: "asthma", 
+        specialty: true, 
+    },  
+    {
         drug: "Fanapt tablet",
         diagnosis: "bipolar disorder",
         altDiagnosis: "schizophrenia", 

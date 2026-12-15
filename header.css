@@ -557,12 +557,13 @@ textarea {
    display: grid;
    grid-template-columns: repeat(2, 1fr);
    width: fit-content;
-   border: 3px solid #343434;
-   border-radius: 20px;
-   background: #343434;
+   border: 2px solid var(--input-border);
+   border-radius: 38px;
+   background: var(--input-background);
    font-weight: bold;
-   color: #343434;
+   color: var(--input-text);
    cursor: pointer;
+   margin: 10px 0 5px 0;
  }
  .toggleContainer::before {
    content: '';
@@ -570,15 +571,15 @@ textarea {
    width: 50%;
    height: 100%;
    left: 0%;
-   border-radius:20px;
-   background: white;
+   border-radius:38px;
+   background: var(--input-accent-color);
    transition: all 0.3s;
  }
  .toggleCheckbox:checked + .toggleContainer::before {
     left: 50%;
  }
  .toggleContainer div {
-   padding: 6px;
+   padding: 10px;
    text-align: center;
    z-index: 1;
  }
@@ -586,19 +587,19 @@ textarea {
    display: none;
  }
  .toggleCheckbox:checked + .toggleContainer div:first-child{
-   color: white;
+   color: var(--input-text);
    transition: color 0.3s;
  }
  .toggleCheckbox:checked + .toggleContainer div:last-child{
-   color: #343434;
+   color: var(--body-primary-color);
    transition: color 0.3s;
  }
  .toggleCheckbox + .toggleContainer div:first-child{
-   color: #343434;
+   color: var(--body-primary-color);
    transition: color 0.3s;
  }
  .toggleCheckbox + .toggleContainer div:last-child{
-   color: white;
+   color: var(--input-text);
    transition: color 0.3s;
  }
    
