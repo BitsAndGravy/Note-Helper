@@ -35,6 +35,12 @@ const drugDatabase = [ // for getQuantity()
         specialty: true, 
     },   
     {
+        drug: 'adalimumab-fkjp 40 mg pen',
+        diagnosis: "Crohn's disease", 
+        formulary: false,
+        specialty: true, 
+    },  
+    {
         drug: "adapalene gel",
         diagnosis: "acne vulgaris", 
         quantityLimitCriteria: true, 
@@ -271,6 +277,12 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "acne vulgaris", 
         formulary: false,
     },  
+    {
+        drug: "calcipotriene cream",
+        diagnosis: "psoriasis vulgaris", 
+        altDiagnosis: "acne vulgaris",
+        formulary: false,
+    }, 
     {
         drug: "calcipotriene ointment",
         diagnosis: "psoriasis vulgaris", 
@@ -602,6 +614,11 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "asthma", 
         specialty: true, 
     },  
+    {
+        drug: "Fasenra pen 30 mg/mL",
+        diagnosis: "asthma", 
+        specialty: true, 
+    }, 
     {
         drug: "Fanapt tablet",
         diagnosis: "bipolar disorder",
@@ -1126,6 +1143,18 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "psoriasis",  
         formulary: false, 
     },  
+    {
+        drug: "Orencia ClickJet", 
+        diagnosis: "rheumatoid arthritis",
+        formulary: false,
+        specialty: true,
+    },
+    {
+        drug: "Orencia ClickJet 125 mg/mL", 
+        diagnosis: "rheumatoid arthritis",
+        formulary: false,
+        specialty: true,
+    },
     {
         drug: "Orencia vial", 
         diagnosis: "rheumatoid arthritis",
