@@ -360,7 +360,6 @@ function checkForm() { // Used for the Save button. checks if age input is fille
 
             textOutput += `Qset ${form.qsetResult.value}.\n`
             
-            // switching to toggle for gender
             // Gender, age, date joined.
             let gender = form.elements.gender.value;
             textOutput += gender || '';
@@ -377,13 +376,14 @@ function checkForm() { // Used for the Save button. checks if age input is fille
                     // If none, blank.
                     : '';   
             
-
-            // Gender, age, date joined.
-            /* switching back to radio options
+            /* test for toggle; switching back to radio options due to better visual consistency
             let gender = form.gender.checked ? 'Male' : 'Female';
             textOutput += gender;
             textOutput += form.age.value ? ` age ${form.age.value}. ` : '. ';
-            textOutput += `Joined plan ${form.member.value || '[member date]'}.\n\n`;*/
+            */
+
+
+            textOutput += `Joined plan ${form.member.value || '[member date]'}.\n\n`;
 
         // HISTORY heading
         textOutput += 'HISTORY\n';
