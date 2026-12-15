@@ -205,7 +205,12 @@ button:active {
 
 .false-button:hover {
     background-color: var(--input-accent-color);
-    color: var(--body-primary-color);
+    color: var(--input-accent-contrast) !important;
+}
+
+.false-button:hover h3 {
+    color: var(--input-accent-contrast);
+    transition: 0.3s;
 }
 
 .false-button:active {
@@ -591,11 +596,11 @@ textarea {
    transition: color 0.3s;
  }
  .toggleCheckbox:checked + .toggleContainer div:last-child{
-   color: var(--body-primary-color);
+   color: var(--input-accent-contrast);
    transition: color 0.3s;
  }
  .toggleCheckbox + .toggleContainer div:first-child{
-   color: var(--body-primary-color);
+   color: var(--input-accent-contrast);
    transition: color 0.3s;
  }
  .toggleCheckbox + .toggleContainer div:last-child{
@@ -620,7 +625,7 @@ ul li a { /* Color for links defined elsewhere */
 
 ul li a:hover {
     background-color: var(--input-accent-color);
-    color: var(--body-primary-color);
+    color: var(--input-accent-contrast);
     transition: 200ms;
 }
 
@@ -759,7 +764,7 @@ ul li a:active {
 
         .days .today {
             background-color: var(--input-accent-color);
-            color: var(--body-primary-color) !important;
+            color: var(--input-accent-contrast) !important;
             font-weight: bold;
         }
 
