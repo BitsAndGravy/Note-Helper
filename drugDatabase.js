@@ -563,6 +563,18 @@ const drugDatabase = [ // for getQuantity()
         specialty: true,
     },  
     {
+        drug: 'Enoby syringe',
+        diagnosis: 'age-related osteoporosis',
+        formulary: false,
+        specialty: true,
+    },  
+    {
+        drug: 'Enoby syringe 60 mg/mL',
+        diagnosis: 'age-related osteoporosis',
+        formulary: false,
+        specialty: true,
+    },  
+    {
         drug: 'Entyvio pen',
         diagnosis: 'ulcerative colitis',
         specialty: true,
