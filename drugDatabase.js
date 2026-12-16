@@ -1213,6 +1213,12 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "postmenopausal atrophic vaginitis",
     },
     {
+        drug: 'Ovidrel syringe', 
+        diagnosis: 'female infertility',
+        formulary: false,
+        specialty: true,
+    },
+    {
         drug: "Ozempic pen", 
         diagnosis: "T2DM",
         altDiagnosis: "obesity",
@@ -1582,6 +1588,16 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "testosterone cypionate vial", 
         diagnosis: "testicular hypofunction",
+    },   
+    {
+        drug: 'Tezspire syringe', 
+        diagnosis: 'moderate persistent asthma',
+        specialty: true,
+    },   
+    {
+        drug: 'Tezspire syringe 210 mg/1.91 mL', 
+        diagnosis: 'moderate persistent asthma',
+        specialty: true,
     },   
     {
         drug: "Tirosint capsule",
