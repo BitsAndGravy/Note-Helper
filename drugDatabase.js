@@ -5,6 +5,18 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Actemra ACTPen",
+        diagnosis: "rheumatoid arthritis", 
+        formulary: false, 
+        specialty: true,
+    },  
+    {
+        drug: "Actemra ACTPen 162 mg/0.9 mL",
+        diagnosis: "rheumatoid arthritis", 
+        formulary: false, 
+        specialty: true,
+    },  
+    {
         drug: "Actemra vial",
         diagnosis: "rheumatoid arthritis", 
         formulary: false, 
@@ -338,6 +350,12 @@ const drugDatabase = [ // for getQuantity()
         specialty: true,
     },  
     {
+        drug: "Cimzia syringe kit 2x200 mg/mL",
+        diagnosis: "rheumatoid arthritis", 
+        formulary: false,
+        specialty: true,
+    },  
+    {
         drug: "cinacalcet tablet",
         diagnosis: "hyperparathyroidism", 
         altDiagnosis: "hypercalcemia",
@@ -600,6 +618,18 @@ const drugDatabase = [ // for getQuantity()
     },   
     {
         drug: "Eylea syringe",
+        diagnosis: "retinal neovascularization",
+        formulary: false,
+        specialty: true, 
+    },  
+    {
+        drug: "Eylea vial",
+        diagnosis: "retinal neovascularization",
+        formulary: false,
+        specialty: true, 
+    },  
+    {
+        drug: "Eylea vial HD 8 mg/0.07 mL",
         diagnosis: "retinal neovascularization",
         formulary: false,
         specialty: true, 
