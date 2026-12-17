@@ -82,6 +82,8 @@ const fullDiagnosisList = [
     'dermatophytosis',
     'diabetes',
     'diarrhea',
+    'drug-induced',
+    'drug-induced subacute dyskinesia',
     'dysphagia',
 
     'enterobiasis',

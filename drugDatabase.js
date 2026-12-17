@@ -1022,6 +1022,24 @@ const drugDatabase = [ // for getQuantity()
         specialty: true,
     }, 
     {
+        drug: 'Lupron Depot kit',
+        diagnosis: 'endometriosis',
+        formulary: false, 
+        specialty: true,
+    }, 
+    {
+        drug: 'Lupron Depot kit 3.75 mg',
+        diagnosis: 'endometriosis',
+        formulary: false, 
+        specialty: true,
+    }, 
+    {
+        drug: 'Lupron Depot kit 11.25 mg',
+        diagnosis: 'endometriosis',
+        formulary: false, 
+        specialty: true,
+    }, 
+    {
         drug: "lurasidone tablet",
         diagnosis: "bipolar disorder",
     }, 
