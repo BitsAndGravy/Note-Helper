@@ -1902,6 +1902,11 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     }, 
     {
+        drug: 'Zeposia capsule',
+        diagnosis: 'relapsing-remitting multiple sclerosis',
+        specialty: true,
+    }, 
+    {
         drug: "Zelsuvmi 10.3% gel",
         diagnosis: "molluscum contagiosum",
         formulary: false,
