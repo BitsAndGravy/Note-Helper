@@ -1271,6 +1271,11 @@ const drugDatabase = [ // for getQuantity()
         specialty: true,
     },
     {
+        drug: 'Pregnyl vial 10,000 unit',
+        diagnosis: 'female infertility',
+        specialty: true,
+    },
+    {
         drug: "Prevymis tablet",
         diagnosis: "CMV prevention",
         altDiagnosis: "transplant status", 
