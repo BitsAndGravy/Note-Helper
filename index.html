@@ -687,6 +687,7 @@
 
                                 <!-- Quantity; only applies to QL template -->
                                 <div>
+                                    <!-- needs built, space reserved for future reference -->
                                 </div>
 
                                 <!-- Denial reasons; applies to Standard PA, Non-formulary, Quantity limit; does NOT apply to NF-off-label or benefit exclusion -->
@@ -699,6 +700,37 @@
                                         tabindex="-1"
                                         placeholder="denial reasons"></textarea>    
                                 </div>
+
+                                <!-- Non-formulary off-label section -->
+                                 <div id="nonFormularyOffLabelInputs">
+                                    <div>
+                                        <label for="submittedDiagnosis">OL1</label>
+                                        <textarea
+                                            id="submittedDiagnosis"
+                                            name="submittedDiagnosis"
+                                            placeholder="submitted diagnosis"
+                                            tabindex="-1"
+                                            class="appealTextarea appeal-textarea-single-line"></textarea>
+                                    </div>
+                                    <div>
+                                        <label for="requestedProduct">OL2</label>
+                                        <textarea
+                                            id="requestedProduct"
+                                            name="requestedProduct"
+                                            placeholder="product (i.e. drug name)"
+                                            tabindex="-1"
+                                            class="appealTextarea appeal-textarea-single-line"></textarea>
+                                    </div>
+                                    <div>
+                                        <label for="coveredIndications">OL3</label>
+                                        <textarea
+                                            id="coveredIndications"
+                                            name="coveredIndications"
+                                            placeholder="covered indication(s)"
+                                            tabindex="-1"
+                                            class="appealTextarea appeal-textarea-single-line"></textarea>
+                                    </div>
+                                 </div>
 
                                 <!-- Criteria name; applies to all except benefit exclusion -->
                                 <div id="criteriaNameDiv" class="overflow-hidden">

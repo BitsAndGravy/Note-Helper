@@ -319,10 +319,20 @@ function createDenialLanguage() {
         } else
 
         // Non-formulary
-        if ((template === NF) || (template === NFO)) {
+        if (template === NF) {
             denialLanguageText += 'Your current records with us and the information submitted by your doctor do not show you meet the following criteria for non-formulary drugs: ';
             denialLanguageText += '\n\n';
             denialLanguageText += appealDenialReasons.value;
+            denialLanguageText += '\n\n';
+        }
+
+        // Non-formulary Off-label
+        if (template === NFO) {
+            denialLanguageText += 'Your current records with us and the information submitted by your doctor do not show you meet the following criteria for non-formulary drugs: ';
+            denialLanguageText += '\n\n';
+            denialLanguageText += '- the requested product is being used for a Food and Drug Administration (FDA)-approved or compendia (a collection of clinical data and evidence)-supported indication. ';
+            denialLanguageText += `A diagnosis of ${form.submittedDiagnosis.value} is not a FDA-approved or compendia-supported use for the requested product. `
+            denialLanguageText += `FDA-approved and/or compendia-supported diagnoses for ${form.requestedProduct.value} include ${form.coveredIndications.value}. `
             denialLanguageText += '\n\n';
         }
 
