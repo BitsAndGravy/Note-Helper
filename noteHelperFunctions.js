@@ -232,8 +232,8 @@ function appealBuilderUpdate() {
     appealDLtypeChanged(); // Updates template
 
     // Relating to the state selected
-    updateSection(); // Updates section heading that the benefit exclusion can be found under in the certificate of coverage
     updateTemplateOptions(); // Restricts use of NF templates for certain states
+    updateSection(); // Updates section heading that the benefit exclusion can be found under in the certificate of coverage
 }
 
     function appealDenialLanguageTypeUpdate() {
@@ -270,7 +270,10 @@ function appealBuilderUpdate() {
             hideContent('criteriaNameDiv');
             hideContent('nonFormularyOffLabelInputs');
 
-            document.getElementById('fullState').innerText = getStateName();
+            let newState = getStateName();
+            document.getElementById('BEstate').options[newState].selected = true;
+            updateSection();
+            
 
         } else if (template === NFO) {
             showContent('criteriaNameDiv');
@@ -285,16 +288,6 @@ function appealBuilderUpdate() {
             hideContent('benefitExclusionInputs');
             hideContent('nonFormularyOffLabelInputs');
         }
-    }
-
-    // For appeal denial language
-    function updateSection() {
-        // Updates section heading that the benefit exclusion can be found under in the certificate of coverage
-        if (document.getElementById('state').value === 'NJ') {
-            document.getElementById('section').value = 'Exclusions';
-        } else {
-            document.getElementById('section').value = 'Pharmacy Benefits';
-        };
     }
 
     function updateTemplateOptions() {
@@ -334,6 +327,16 @@ function appealReasonTextCheck() {
     } else {
         ele.style.backgroundColor = '';
     }
+}
+
+// For appeal denial language
+function updateSection() {
+    // Updates section heading that the benefit exclusion can be found under in the certificate of coverage
+    if (document.getElementById('BEstate').value === 'New Jersey') {
+        document.getElementById('section').value = 'Exclusions';
+    } else {
+        document.getElementById('section').value = 'Pharmacy Benefits';
+    };
 }
 
 // Heart of the appeal denial language builder.
@@ -425,8 +428,8 @@ function createDenialLanguage() {
     // Reference
         // Benefit exclusion 
         if (template === BE) {
-            let stateFullName = getStateName();
-            denialLanguageText += `Reference: Oscar Certificate of Coverage, ${stateFullName} 2026, ${form.exchangeStatus.value} Exchange, ${form.planName.value}, ${form.section.value} `;
+            //let stateFullName = getStateName();
+            denialLanguageText += `Reference: Oscar Certificate of Coverage, ${form.BEstate.value} 2026, ${form.exchangeStatus.value} Exchange, ${form.planName.value}, ${form.section.value} `;
         } else {
             denialLanguageText += form.criteriaName.value;
         }

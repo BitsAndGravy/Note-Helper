@@ -9,7 +9,7 @@ const settingsList = [
 window.onload = function() {
     setDefaults();
     loadSettings();
-    createStateSelectOptions();
+    stateAbbreviationOptions();
     displayDrugDatabase();
     displayDiagnosisList();
 };

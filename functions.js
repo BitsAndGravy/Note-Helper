@@ -53,6 +53,30 @@ const stateClientList = [ // for use with createStateSelectOptions()
     //'WY',   // Wyoming
 ]
 
+const stateNameList = [
+    ['', ''],
+    ['AZ', 'Arizona'], 
+    ['FL', 'Florida'],
+    ['GA', 'Georgia'],
+    ['IA', 'Iowa'],
+    ['IL', 'Illinois'],
+    ['KS', 'Kansas'],
+    ['MI', 'Michigan'],
+    ['MO', 'Missouri'],
+    ['MS', 'Mississippi'],
+    ['NC', 'North Carolina'],
+    ['NE', 'Nebraska'],
+    ['NJ', 'New Jersey'],
+    ['NY', 'New York'],
+    ['OH', 'Ohio'],
+    ['OK', 'Oklahoma'],
+    ['PA', 'Pennsylvania'],
+    ['SC', 'South Carolina'],
+    ['TN', 'Tennessee'],
+    ['TX', 'Texas'],
+    ['VA', 'Virginia'],
+]
+
 const fullDiagnosisList = [
     'abnormal blood chemistry',
     'acne',
@@ -237,17 +261,21 @@ const mdSpecialtyList = [
 ]
 
 function createStateSelectOptions () {
+    stateAbbreviationOptions();
+    stateNames();  // State list for appeals denial language builder
+}
 
+function stateAbbreviationOptions() {
     // Create list of states
     for(i = 0; i < stateClientList.length; i++) {
-            
-        // Create option, assign attributes.
+        // Primary state list
+            // Create option, assign attributes.
             let option = document.createElement('option');
             option.value = stateClientList[i];
             option.innerHTML = stateClientList[i];
             option.id = stateClientList[i];
-            
-        // Add option to state select element.
+                
+            // Add option to state select element.
             let destination = document.getElementById('state');
             destination.appendChild(option);
     };
@@ -261,6 +289,37 @@ function createStateSelectOptions () {
     } else {
         stateSelect.options['FL'].selected = true;
     }
+}
+
+function stateNames() {       
+    for(i = 0; i < stateNameList.length; i++) {
+            // Create option, assign attributes.
+            let optionA = document.createElement('option');
+            optionA.value = stateNameList[i][1];
+            optionA.innerHTML = stateNameList[i][1];
+            optionA.id = stateNameList[i][1];
+                
+            // Add option to state select element.
+            let destinationA = document.getElementById('BEstate');
+            destinationA.appendChild(optionA);  
+    };
+
+    // Sort alphabetically
+    let stateNames = document.getElementById('BEstate');
+
+            // 1. Convert to array
+            let options = Array.from(stateNames.options);
+
+            // 2. Sort alphabetically
+            options.sort((a, b) => a.text.localeCompare(b.text));
+
+            // 3. Re-append the sorted options
+            options.forEach(option => stateNames.appendChild(option));
+
+    // Copy state name from initial input
+    let copyState = document.getElementById('BEstate');
+    let stateName = getStateName()
+    copyState.options[stateName].selected = true;
 }
 
 var notePreviewText = '';
