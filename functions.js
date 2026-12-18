@@ -663,7 +663,7 @@ function checkAlwaysShowQuantitySetting() {
 function checkState() {
     checkRegulations();
     checkNFStates();
-    updateSection();
+    appealBuilderUpdate(); // For appeals denial language builder
 }
 
     const stateRegulations = [
@@ -826,6 +826,9 @@ function showQL() {
 
 // When 70 or 76 is selected.
 function showQuantity() {
+    checkNFStates();
+    appealBuilderUpdate();
+
     let alwaysShowQuantity = localStorage.getItem('alwaysShowQuantity'); // Check settings
 
     if(alwaysShowQuantity == 'no') {    // If 'always show quantity' is not selected in settings:
@@ -858,8 +861,7 @@ function showQuantity() {
         }
     } 
     // If setting is 'yes' to always show quantity, do nothing 
-    checkNFStates();
-    appealDenialLanguageTypeUpdate();
+    
 }
 
 
@@ -1065,6 +1067,8 @@ function caseTypeSelection() {
     } 
 
     if (caseType === 'First-level appeal' || caseType === 'Second-level appeal') {
+        appealBuilderUpdate();
+
         showContent('appealDenialAdditionalNotes');
         showContent('appealDenialInputsDiv');
         showOverflow('appealDenialAdditionalNotes');
@@ -1078,8 +1082,6 @@ function caseTypeSelection() {
             conc.value = 'Previously \n\nNo reopening or peer-to-peer. \n\nOn appeal, ';
         };
 
-        appealDenialLanguageTypeUpdate();
-        appealDLtypeChanged();
     } else {
         hideContent('appealDenialAdditionalNotes');
         hideContent('appealDenialInputsDiv');
@@ -1088,35 +1090,7 @@ function caseTypeSelection() {
         document.getElementById('appealReasonText').tabIndex = -1; 
         changeTabIndex(appealBuilderList, -1);
     }
-    
-    showAppealReason();
 }
-
-    function appealDenialLanguageTypeUpdate() {
-
-        let rejectCode = document.getElementById('rejectCode').value;
-        let rejectQL = document.getElementById('quantityLimit').checked;
-        let appealDLtype = document.getElementById('appealDLtype');
-
-        if (rejectCode === '75-Standard PA') {
-            appealDLtype.value = 'standardPA';
-        } else if (rejectCode === '70-Non-formulary') {
-            appealDLtype.value = 'nonFormulary';
-        } else if (rejectQL) {
-            appealDLtype.value = 'quantityLimit';
-        }
-
-        updateSection();
-    }
-
-    // For appeal denial language
-    function updateSection() {
-        if (document.getElementById('state').value === 'NJ') {
-            document.getElementById('section').value = 'Exclusions';
-        } else {
-            document.getElementById('section').value = 'Pharmacy Benefits';
-        }
-    }
 
 
 // When New Member checked. Uncertain if I want this left as adding to textbox (serves as good reminder) vs adding to buildNote() (takes up less space, works more consistently with less coding)
@@ -1322,30 +1296,6 @@ function calculateIROdueDate() {
             return hoursApart > 48;
         }
 
-    const appealOptionsList = [
-        'mdSpecialty',   
-        'sendToIRO',               
-        'appealDenial',            
-        'A3copyButton',             
-    ]
-
-    const appealBuilderList = [
-        'mdSpecialty', 
-        'sendToIRO',   
-        'specialtyAppealsTrackerLink',
-        'appealDLtype',
-        'appealCondition',
-        'appealReasonNo',
-        'appealReasonYes',
-        'newInformationNo',
-        'newInformationYes',
-        'appealDenialReasons',
-        'criteriaName',
-        'appealDenial2',
-        'createDenialLanguageButton',
-        'copyDenialLanguageButton',
-    ]
-
     // Change tabIndex, typically to 0 or -1 in response to when content hidden or shown
     function changeTabIndex(list, newIndex) {
         for (i = 0; i < list.length; i++) {
@@ -1382,6 +1332,7 @@ function showInfo(info) {
 }
 
 // When 'Copy' clicked for appeal and iro notes
+/*
 function copyAppealText() {
     let element = 'appealDenial';
     let textToCopy = document.getElementById(element).value;
@@ -1390,6 +1341,7 @@ function copyAppealText() {
     let spanName = element + 'Copied';
     animateText(spanName);
 }
+    */
 
 function copyIROtext() {
     addSavedNote('iro');

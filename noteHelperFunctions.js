@@ -197,6 +197,120 @@ function iroTotalCharacterCountCheck(text) {
         }
 }
 
+/* || Appeal denial language builder */
+
+const appealOptionsList = [
+    'mdSpecialty',   
+    'sendToIRO',               
+    'appealDenial',            
+    'A3copyButton',             
+]
+
+const appealBuilderList = [
+    'mdSpecialty', 
+    'sendToIRO',   
+    'specialtyAppealsTrackerLink',
+    'appealDLtype',
+    'appealCondition',
+    'appealReasonNo',
+    'appealReasonYes',
+    'newInformationNo',
+    'newInformationYes',
+    'appealDenialReasons',
+    'criteriaName',
+    'appealDenial2',
+    'createDenialLanguageButton',
+    'copyDenialLanguageButton',
+]
+
+function appealBuilderUpdate() {
+    // Updates if denial reason is shown
+    showAppealReason();
+
+    // Relating to the template selected
+    appealDenialLanguageTypeUpdate(); // Selects predicted template
+    appealDLtypeChanged(); // Updates template
+
+    // Relating to the state selected
+    updateSection(); // Updates section heading that the benefit exclusion can be found under in the certificate of coverage
+    updateTemplateOptions(); // Restricts use of NF templates for certain states
+}
+
+    function appealDenialLanguageTypeUpdate() {
+        let rejectCode = document.getElementById('rejectCode').value;
+        let rejectQL = document.getElementById('quantityLimit').checked;
+        let appealDLtype = document.getElementById('appealDLtype');
+
+        // First select by condition
+        if (rejectCode === '75-Standard PA') {
+            appealDLtype.value = 'standardPA';
+        } else if (rejectCode === '70-Non-formulary') {
+            appealDLtype.value = 'nonFormulary';
+        } else if (rejectQL) {
+            appealDLtype.value = 'quantityLimit';
+        }
+
+        // Then update by state restrictions; unable to do NF in these states.
+        let state = document.getElementById('state').value;
+        if ((state === 'NY' || state === 'VA')) {
+            appealDLtype.value = 'standardPA';
+        }
+    }
+
+    function appealDLtypeChanged() {
+        let form = document.getElementById('appealForm');
+        let template = form.appealDLtype.value;
+        let BE = 'benefitExclusion';
+        let NFO = 'nonFormularyOffLabel';
+
+        if (template === BE) {
+            showContent('benefitExclusionInputs');
+
+            hideContent('appealDenialReasonsDiv');
+            hideContent('criteriaNameDiv');
+            hideContent('nonFormularyOffLabelInputs');
+
+            document.getElementById('fullState').innerText = getStateName();
+
+        } else if (template === NFO) {
+            showContent('criteriaNameDiv');
+            showContent('nonFormularyOffLabelInputs');
+
+            hideContent('appealDenialReasonsDiv');
+            hideContent('benefitExclusionInputs');
+        } else {
+            showContent('appealDenialReasonsDiv')
+            showContent('criteriaNameDiv');
+
+            hideContent('benefitExclusionInputs');
+            hideContent('nonFormularyOffLabelInputs');
+        }
+    }
+
+    // For appeal denial language
+    function updateSection() {
+        // Updates section heading that the benefit exclusion can be found under in the certificate of coverage
+        if (document.getElementById('state').value === 'NJ') {
+            document.getElementById('section').value = 'Exclusions';
+        } else {
+            document.getElementById('section').value = 'Pharmacy Benefits';
+        };
+    }
+
+    function updateTemplateOptions() {
+        // Restricts denial language templates for NY and VA; not allowed to use NF language.
+        let state = document.getElementById('state').value;
+        let appealDLtype = document.getElementById('appealDLtype');
+        if ((state === 'NY') || (state === 'VA')) {
+            appealDLtype.options[1].disabled = true;
+            appealDLtype.options[2].disabled = true;
+        } else {
+            appealDLtype.options[1].disabled = false;
+            appealDLtype.options[2].disabled = false;
+        };
+    }
+
+// Shows/hides provider's reason for appeal based on radio selection
 function showAppealReason() {
     let reasonNo = document.getElementById('appealReasonNo');
     let reasonText = document.getElementById('appealReasonText');
@@ -210,43 +324,8 @@ function showAppealReason() {
     }
 }
 
-const appeal = {
-    appealCondition: '[appealCondition]', 
-    appealDenialReasons: '[appealDenialReasons]',
-    appealReasonText: '[appealReasonText]', 
-    criteriaName: '[criteriaName]',
-    reasonCheckbox: '[reasonCheckbox]',
-    selectedAppealReason: '[selectedAppealReason]',
-    selectedNewInformation: '[selectedNewInformation]',
-};
-
-function appealDLtypeChanged() {
-    let form = document.getElementById('appealForm');
-    let template = form.appealDLtype.value;
-    let BE = 'benefitExclusion';
-    let NFO = 'nonFormularyOffLabel';
-
-    if (template === BE) {
-        showContent('benefitExclusionInputs');
-
-        hideContent('appealDenialReasonsDiv');
-        hideContent('criteriaNameDiv');
-
-        document.getElementById('fullState').innerText = getStateName();
-
-    } else if (template === NFO) {
-        showContent('criteriaNameDiv');
-
-        hideContent('appealDenialReasonsDiv');
-        hideContent('benefitExclusionInputs');
-    } else {
-        showContent('appealDenialReasonsDiv')
-        showContent('criteriaNameDiv');
-
-        hideContent('benefitExclusionInputs');
-    }
-}
-
+// Checks if there is a period at the end of the text; avoids duplicate periods
+// Would like to update to add period if missing, do not add period if one is present. Would need to trim whitespace first.
 function appealReasonTextCheck() {
     let ele = document.getElementById('appealReasonText');
     let text = ele.value;
@@ -257,6 +336,7 @@ function appealReasonTextCheck() {
     }
 }
 
+// Heart of the appeal denial language builder.
 function createDenialLanguage() {
 
     let form = document.getElementById('appealForm');
