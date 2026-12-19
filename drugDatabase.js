@@ -784,6 +784,11 @@ const drugDatabase = [ // for getQuantity()
         specialty: true, 
     },  
     {
+        drug: "Humira pen 80 mg/0.8 mL",
+        diagnosis: "Crohn's disease", 
+        specialty: true, 
+    },  
+    {
         drug: "Hyrimoz pen",
         diagnosis: "ankylosing spondylitis", 
         formulary: false,
@@ -1226,6 +1231,11 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "endometriosis",
     },
     {
+        drug: "Orthovisc syringe", 
+        diagnosis: "osteoarthritis",
+        specialty: true,
+    },
+    {
         drug: "Osphena tablet", 
         diagnosis: "menopausal and female climacteric states",
         altDiagnosis: "postmenopausal atrophic vaginitis",
@@ -1482,6 +1492,16 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     }, 
     {
+        drug: "Skyrizi On-Body Injector (OBI)", 
+        diagnosis: "psoriasis vulgaris",
+        specialty: true,
+    }, 
+    {
+        drug: "Skyrizi On-Body Injector (OBI) 360 mg/2.4 mL", 
+        diagnosis: "psoriasis vulgaris",
+        specialty: true,
+    }, 
+    {
         drug: "Skyrizi pen", 
         diagnosis: "psoriasis vulgaris",
         specialty: true,
@@ -1623,13 +1643,23 @@ const drugDatabase = [ // for getQuantity()
         diagnosis: "testicular hypofunction",
     },   
     {
+        drug: 'Tezspire pen', 
+        diagnosis: 'severe persistent asthma',
+        specialty: true,
+    },   
+    {
+        drug: 'Tezspire pen 210 mg/1.91 mL', 
+        diagnosis: 'severe persistent asthma',
+        specialty: true,
+    },  
+    {
         drug: 'Tezspire syringe', 
-        diagnosis: 'moderate persistent asthma',
+        diagnosis: 'severe persistent asthma',
         specialty: true,
     },   
     {
         drug: 'Tezspire syringe 210 mg/1.91 mL', 
-        diagnosis: 'moderate persistent asthma',
+        diagnosis: 'severe persistent asthma',
         specialty: true,
     },   
     {
