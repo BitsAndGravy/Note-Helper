@@ -705,7 +705,7 @@
                                 <!-- Non-formulary off-label section -->
                                  <div id="nonFormularyOffLabelInputs" class="overflow-hidden">
                                     <div>
-                                        <label for="submittedDiagnosis">OL1</label>
+                                        <label for="submittedDiagnosis">C1</label>
                                         <textarea
                                             id="submittedDiagnosis"
                                             name="submittedDiagnosis"
@@ -714,7 +714,7 @@
                                             class="appealTextarea appeal-textarea-single-line"></textarea>
                                     </div>
                                     <div>
-                                        <label for="requestedProduct">OL2</label>
+                                        <label for="requestedProduct">C2</label>
                                         <textarea
                                             id="requestedProduct"
                                             name="requestedProduct"
@@ -723,7 +723,7 @@
                                             class="appealTextarea appeal-textarea-single-line"></textarea>
                                     </div>
                                     <div>
-                                        <label for="coveredIndications">OL3</label>
+                                        <label for="coveredIndications">C3</label>
                                         <textarea
                                             id="coveredIndications"
                                             name="coveredIndications"
@@ -748,16 +748,22 @@
                                 <div id="benefitExclusionInputs" class="overflow-hidden">
                                     <!-- Drug vs condition; for BE only -->
                                     <div>
-                                        <label for="BEreason">BE1</label>
+                                        <label for="BEreason">B1</label>
                                         <select id="BEreason" name="BEreason" tabindex="-1">
                                             <option value="it">it</option>
                                             <option value="the condition">the condition</option>
                                         </select>
                                         <span> is not covered by your current plan. </span>
                                     </div>
+                                    <div>
+                                        <label for="BEstate">B2</label>
+                                        <!-- for list builder see createStateSelectOptions(), same as state list at the top -->
+                                        <select id="BEstate" onchange="updateSection()"></select>
+                                        
+                                    </div>
 
                                     <div>
-                                        <label for="exchangeStatus">BE2</label>
+                                        <label for="exchangeStatus">B3</label>
                                         <select id="exchangeStatus" name="exchangeStatus" tabindex="-1">
                                             <option value="On" selected>On exchange</option>
                                             <option value="Off">Off exchange</option>
@@ -765,7 +771,7 @@
                                     </div>
 
                                     <div>
-                                        <label for="planName">BE3</label>
+                                        <label for="planName">B4</label>
                                         <textarea
                                             id="planName"
                                             name="planName"
@@ -774,15 +780,10 @@
                                             class="appealTextarea appeal-textarea-single-line"></textarea>
                                     </div>
 
-                                    <div>
-                                        <label for="BEstate">BE4</label>
-                                        <!-- for list builder see createStateSelectOptions(), same as state list at the top -->
-                                        <select id="BEstate" onchange="updateSection()"></select>
-                                        
-                                    </div>
+                                   
 
                                     <div>
-                                        <label for="section">BE5</label>
+                                        <label for="section">B5</label>
                                         <select id="section" name="section" tabindex="-1">
                                             <option value="Exclusions">Exclusions</option>
                                             <option value="Pharmacy Benefits" selected>Pharmacy Benefits</option>
@@ -805,7 +806,7 @@
                                 </div>
 
                                 <div>
-                                    <label for="appealDenial2">A9</label>
+                                    <label for="appealDenial2">A8</label>
                                     <textarea
                                         id="appealDenial2" 
                                         name="appealDenial2" 
@@ -857,7 +858,7 @@
 
                             <div class="background-color-primary padding-5-10-10-10">
                                 <div>
-                                    <label for="typeOfRequest">B1</label>
+                                    <label for="typeOfRequest">I1</label>
                                     <input
                                         type="text"
                                         id="typeOfRequest"
@@ -866,7 +867,7 @@
                                         value="First-Level Appeal">
                                     
                                     <br>
-                                    <label for="specialtyRequested">B2</label>
+                                    <label for="specialtyRequested">I2</label>
                                     <input
                                         type="text"
                                         id="specialtyRequested"
@@ -874,7 +875,7 @@
                                         placeholder="specialty">
 
                                     <br>
-                                    <label for="tatDueDate">B3</label>
+                                    <label for="tatDueDate">I3</label>
                                     <input 
                                         type="text"
                                         id="tatDueDate"
@@ -885,7 +886,7 @@
 
                                     <div id="iroSubmissionType" class="border-only background-color-secondary padding-10">Click 'Get IRO due date' to see IRO Submission Type</div>
 
-                                    <label for="iroDueDate">B4</label>
+                                    <label for="iroDueDate">I4</label>
                                     <input
                                         type="text"
                                         id="iroDueDate"
@@ -897,7 +898,7 @@
                                     
 
                                     <br>
-                                    <label for="iroClinicalSummary">B5</label>
+                                    <label for="iroClinicalSummary">I5</label>
                                     <textarea
                                         id="iroClinicalSummary"
                                         class="appealTextarea"
@@ -910,7 +911,7 @@
                                     </div>
                                     <br>
 
-                                    <label for="iroQuestions">B6</label>
+                                    <label for="iroQuestions">I6</label>
                                     <textarea
                                         id="iroQuestions"
                                         class="appealTextarea"
