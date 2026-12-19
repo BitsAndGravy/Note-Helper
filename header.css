@@ -534,8 +534,8 @@ tr:nth-child(even) {
 }
 
 tr:hover {
-    background-color: var(--button-hover);
-    color: var(--body-primary-color);
+    background-color: var(--body-text);
+    color: var(--input-background-focus);
 }
 
 
