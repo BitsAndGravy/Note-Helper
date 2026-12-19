@@ -1462,6 +1462,16 @@ const drugDatabase = [ // for getQuantity()
         specialty: true,
     }, 
     {
+        drug: "Simponi pen", 
+        diagnosis: "rheumatoid arthritis",
+        specialty: true,
+    }, 
+    {
+        drug: "Simponi pen 50 mg/0.5 mL", 
+        diagnosis: "rheumatoid arthritis",
+        specialty: true,
+    }, 
+    {
         drug: "sitagliptin tablet", 
         diagnosis: "T2DM",
         formulary: false,
@@ -1844,6 +1854,11 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "Xdemvy eye drops",
         diagnosis: "infestation by Demodex mites",
+    }, 
+    {
+        drug: "tofacitinib ER tablet 11 mg",
+        diagnosis: "psoriatic arthropathy",
+        specialty: true,
     }, 
     {
         drug: "Xhance nasal spray",
