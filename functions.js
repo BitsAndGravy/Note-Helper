@@ -208,6 +208,7 @@ const fullDiagnosisList = [
     'sexual dysfunction',
     'shift work sleep disorder',
     'Sjogren syndrome',
+    'spondylosis',
 
     'T2DM and obesity',
     'tinea capitis',
