@@ -1241,6 +1241,11 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "postmenopausal atrophic vaginitis",
     },
     {
+        drug: "Otezla tablet 30 mg", 
+        diagnosis: "psoriasis",
+        specialty: true,
+    },
+    {
         drug: 'Ovidrel syringe', 
         diagnosis: 'female infertility',
         formulary: false,
