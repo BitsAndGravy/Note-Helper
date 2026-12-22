@@ -232,6 +232,10 @@ button:active {
     flex-direction: column;
 }
 
+.flex-horizontal {
+    flex-direction: row;
+}
+
 .footing {
     background-color: var(--footer-background);
     padding: 8px 10px 8px 10px;
@@ -360,6 +364,10 @@ input[type=text] {
 
 .justify-space-evenly {
     justify-content: space-evenly;
+}
+
+.margin-zero {
+    margin: 0;
 }
 
 .margin-5 {
@@ -617,11 +625,13 @@ ul {
     display: flex;
 }
 
-ul li a { /* Color for links defined elsewhere */
+
+ul li a { /* Color for links defined elsewhere  */
     display: block;
-    padding: 14px 16px;
+    padding: 10px 10px;
     text-decoration: none;
 }
+
 
 ul li a:hover {
     background-color: var(--input-accent-color);
