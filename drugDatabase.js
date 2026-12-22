@@ -764,6 +764,16 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Hemlibra vial",
+        diagnosis: "hereditary factor VIII deficiency", 
+        specialty: true, 
+    },  
+    {
+        drug: "Hemlibra vial 150 mg/mL",
+        diagnosis: "hereditary factor VIII deficiency", 
+        specialty: true, 
+    },  
+    {
         drug: "Humalog KwikPen",
         diagnosis: "T2DM", 
         formulary: false, 
@@ -828,7 +838,7 @@ const drugDatabase = [ // for getQuantity()
     },  
     {
         drug: "Ingrezza capsule",
-        diagnosis: "Huntington's disease", 
+        diagnosis: "drug-induced subacute dyskinesia", 
         altDiagnosis: "tardive dyskinesia",
         formulary: false, 
         specialty: true,
