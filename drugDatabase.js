@@ -1415,7 +1415,7 @@ const drugDatabase = [ // for getQuantity()
     },
     {
         drug: 'Rezdiffra 80 mg tablet',
-        diagnosis: 'hepatic fibrosis',
+        diagnosis: "nonalcoholic steatohepatitis (NASH)",
         formulary: false,
         specialty: true,
     },
@@ -1694,13 +1694,27 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,     
     }, 
     {
-        drug: "Tremfya 100 mg/mL pen",
+        drug: "Tremfya pen",
         diagnosis: "Crohn's disease",
+        altDiagnosis: 'ulcerative colitis',
         specialty: true,     
     }, 
     {
-        drug: "Tremfya 200 mg/2 mL pen",
+        drug: "Tremfya pen 100 mg/mL",
         diagnosis: "Crohn's disease",
+        altDiagnosis: 'ulcerative colitis',
+        specialty: true,     
+    }, 
+    {
+        drug: "Tremfya pen 200 mg/2 mL",
+        diagnosis: "Crohn's disease",
+        altDiagnosis: 'ulcerative colitis',
+        specialty: true,     
+    }, 
+    {
+        drug: "Tremfya pen induction 200 mg/2 mL",
+        diagnosis: "Crohn's disease",
+        altDiagnosis: 'ulcerative colitis',
         specialty: true,     
     }, 
     {

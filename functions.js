@@ -129,6 +129,7 @@ const fullDiagnosisList = [
     'headache',
     'hemorrhoids',
     'hepatic encephalopathy',
+    'hepatic fibrosis',
     'heterozygous familial hypercholesterolemia [HeFH]',
     'histoplasmosis',
     'homozygous familial hypercholesterolemia [HoFH]',
