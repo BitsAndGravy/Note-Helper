@@ -387,6 +387,10 @@ input[type=text] {
   'opsz' 24
 }
 
+.material-symbols-outlined.size-48 {
+    font-size: 48px;
+}
+
 .opacity-0 {
     opacity: 0;
 }
@@ -551,6 +555,8 @@ tr:hover {
 .text-sm {
     font-size: .8rem;
 }
+
+
 
 textarea {
     field-sizing: content; /* height of the textarea will automatically increase based on the number of lines entered. */
