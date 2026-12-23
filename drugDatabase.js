@@ -1969,6 +1969,16 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     }, 
     {
+        drug: "Yesintek syringe",
+        diagnosis: "psoriasis",
+        specialty: true, 
+    }, 
+    {
+        drug: "Yesintek syringe 90 mg/mL",
+        diagnosis: "psoriasis",
+        specialty: true, 
+    }, 
+    {
         drug: "Yeztugo tablet",
         diagnosis: "HIV pre-exposure prophylaxis",
         quantityLimitCriteria: true, 
