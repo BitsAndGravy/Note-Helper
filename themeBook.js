@@ -30,9 +30,9 @@ const themeBook = {
         group: 'Generic',
         optGroup: 'generic'
     },
-    oscarBlue: {
-        name: 'oscar-blue', 
-        title: 'Oscar Blue', 
+    oscar: {
+        name: 'oscar', 
+        title: 'Oscar', 
         style: 'light',
         group: 'Generic',
         optGroup: 'generic'

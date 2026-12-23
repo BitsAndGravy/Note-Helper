@@ -1,12 +1,12 @@
-:root, [data-theme='oscar-blue'] {
+:root, [data-theme='oscar'] {
     /* Main features */
-    --main-background: #f7f5eb;
-    --header-background: #4f50ff;
-    --footer-background: #f7f5eb;
-    --body-primary-color: #f7f5eb;
+    --main-background: #F3EFE3;
+    --header-background: #1F0D05;
+    --footer-background: #F3EFE3;
+    --body-primary-color: #F3EFE3;
     --body-secondary-color: white;
-    --body-border-color: #b9baff;
-    --body-gradient: #f7f5eb;
+    --body-border-color: #43342D;
+    --body-gradient: #F3EFE3;
     --shadow: transparent;
     
     /* Text */
@@ -32,7 +32,7 @@
     --input-accent-color: #4f50ff;
     --input-accent-contrast: white;
     --input-border: #92887f;
-    --input-border-focus: #4a3b33;
+    --input-border-focus: #43342D;
 }
 
 /* || Generic themes */
