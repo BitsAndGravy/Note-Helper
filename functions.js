@@ -1211,7 +1211,12 @@ function iroChecked() {
     }
 }
 
+    // List of holidays 2027
+
+
 function calculateIROdueDate() {
+    
+
     // Calculate IRO due date
         let tat = new Date(document.getElementById('tatDueDate').value);
 
@@ -1357,12 +1362,12 @@ function calculateIROdueDate() {
             return hoursApart > 48;
         }
 
-    // Change tabIndex, typically to 0 or -1 in response to when content hidden or shown
-    function changeTabIndex(list, newIndex) {
-        for (i = 0; i < list.length; i++) {
-            document.getElementById(list[i]).tabIndex = newIndex;
-        }
+// Change tabIndex, typically to 0 or -1 in response to when content hidden or shown
+function changeTabIndex(list, newIndex) {
+    for (i = 0; i < list.length; i++) {
+        document.getElementById(list[i]).tabIndex = newIndex;
     }
+}
 
 // Show or hide additional content (used for IRO preview, settings page diagnosis list and drug list)
 function showList(target) {
