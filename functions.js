@@ -1211,12 +1211,27 @@ function iroChecked() {
     }
 }
 
-    // List of holidays 2027
+// List of holidays
+const oscarHolidays = [
+    // 2026
+    ['2026-12-25', 'Christmas Day'],
+
+    // 2027 (unofficial)
+    ['2027-01-01', "New Year's Day"],
+    ['2027-01-18', "Martin Luther King, Jr Day"],
+    ['2027-05-31', "Memorial Day"],
+    ['2027-06-19', "Juneteenth"],
+    ['2027-07-04', "Independence Day"],
+    ['2027-09-06', "Labor Day"],
+    ['2027-11-25', "Thanksgiving Day"],
+    ['2027-12-25', 'Christmas Day'],
+
+    // 2028
+    ['2028-01-01', "New Year's Day"]
+]
 
 
 function calculateIROdueDate() {
-    
-
     // Calculate IRO due date
         let tat = new Date(document.getElementById('tatDueDate').value);
 
@@ -1308,6 +1323,9 @@ function calculateIROdueDate() {
         } else {
             iroSpan.innerText = 'Error. Enter TAT date as MM-DD-YYYY, HH:MM'
         }
+    
+    // Upcoming holidays
+    iroSpan.innerText += checkUpcomingHolidays();
 }
 
     function between48hoursAnd3days(tat, threeDays, today) {
@@ -1361,6 +1379,21 @@ function calculateIROdueDate() {
             // Return true if the business time gap is strictly more than 48 hours
             return hoursApart > 48;
         }
+
+    function checkUpcomingHolidays() {
+        let today = new Date ();
+        let endDate = today.addDays(10);
+        let upcomingHolidayText = '';
+        for(date of oscarHolidays) {
+            let holidayDate = new Date(date[0])
+            if((holidayDate >= today) && (holidayDate <= endDate)) {
+                upcomingHolidayText += `\n${date[1]} is on ${date[0]}`;
+            } else {
+                upcomingHolidayText = "No holidays in the next 10 days."
+            }
+        }
+        return upcomingHolidayText;
+    }
 
 // Change tabIndex, typically to 0 or -1 in response to when content hidden or shown
 function changeTabIndex(list, newIndex) {
