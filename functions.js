@@ -205,6 +205,7 @@ const fullDiagnosisList = [
     'schizoaffective disorder, bipolar type',
     'schizoaffective disorder, depressive type',
     'seborrheic dermatitis',
+    'secondary progressive multiple sclerosis',
     'severe persistent asthma',
     'sexual dysfunction',
     'shift work sleep disorder',
