@@ -1,4 +1,9 @@
-const drugDatabase = [ // for getQuantity()
+const drugDatabase = [
+    {
+        drug: "abiraterone tablet",
+        diagnosis: "malignant neoplasm of prostate", 
+        specialty: true, 
+    },  
     {
         drug: "Accrufer capsule",
         diagnosis: "iron deficiency anemia", 
@@ -662,6 +667,16 @@ const drugDatabase = [ // for getQuantity()
         specialty: true, 
     }, 
     {
+        drug: "Fasenra syringe",
+        diagnosis: "asthma", 
+        specialty: true, 
+    },  
+    {
+        drug: "Fasenra syringe 30 mg/mL",
+        diagnosis: "asthma", 
+        specialty: true, 
+    },  
+    {
         drug: "Fanapt tablet",
         diagnosis: "bipolar disorder",
         altDiagnosis: "schizophrenia", 
@@ -891,7 +906,6 @@ const drugDatabase = [ // for getQuantity()
         drug: "itraconazole solution",
         diagnosis: "esophageal candidiasis",
         altDiagnosis: "oropharyngeal candidiasis",
-
     }, 
     {
         drug: "ivermectin 1% cream",

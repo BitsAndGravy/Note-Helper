@@ -111,6 +111,7 @@ const fullDiagnosisList = [
     'dysphagia',
 
     'enterobiasis',
+    'eosinophilic asthma',
     'epigastric pain',
     'erosive esophagitis',
     'esophageal candidiasis',
