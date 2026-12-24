@@ -1604,6 +1604,7 @@ const drugDatabase = [ // for getQuantity()
         drug: "Sucraid solution", 
         diagnosis: "sucrase-isomaltase deficiency",
         formulary: false,
+        specialty: true,
     }, 
     {
         drug: "sucralfate oral suspension", 
@@ -1906,6 +1907,21 @@ const drugDatabase = [ // for getQuantity()
         formulary: false,
     },  
     {
+        drug: "Vyvgart Hytrulo",
+        diagnosis: "chronic inflammatory demyelinating polyneuritis (CIDP)",
+        specialty: true,
+    }, 
+    {
+        drug: "Vyvgart Hytrulo solution 1,008 mg-11,200 units/5.6 mL",
+        diagnosis: "chronic inflammatory demyelinating polyneuritis (CIDP)",
+        specialty: true,
+    }, 
+    {
+        drug: "Vyvgart Hytrulo syringe 1,000 mg-10,000 units/5 mL",
+        diagnosis: "chronic inflammatory demyelinating polyneuritis (CIDP)",
+        specialty: true,
+    }, 
+    {
         drug: "Vyzulta eye drops",
         diagnosis: "open-angle glaucoma",
         formulary: false,
@@ -2033,6 +2049,11 @@ const drugDatabase = [ // for getQuantity()
         drug: "Yeztugo tablet",
         diagnosis: "HIV pre-exposure prophylaxis",
         quantityLimitCriteria: true, 
+    }, 
+    {
+        drug: "Yupelri solution for inhalation",
+        diagnosis: "severe persistent asthma",
+        formulary: false, 
     }, 
     {
         drug: "Zavzpret nasal spray",
