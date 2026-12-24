@@ -736,6 +736,16 @@ const drugDatabase = [ // for getQuantity()
         formulary: false, 
     },  
     {
+        drug: "Gamunex-C vial", 
+        diagnosis: "inflammatory polyneuropathies", 
+        specialty: true, 
+    }, 
+    {
+        drug: "Gamunex-C vial 20 gram/200 mL", 
+        diagnosis: "inflammatory polyneuropathies", 
+        specialty: true, 
+    }, 
+    {
         drug: "Gvoke HypoPen", 
         diagnosis: "T2DM",
         altDiagnosis: "T1DM", 
@@ -1019,7 +1029,17 @@ const drugDatabase = [ // for getQuantity()
     {
         drug: "lisdexamfetamine chewable tablet",
         diagnosis: "ADHD", 
-    },  
+    },
+    {
+        drug: "Livdelzi capsule",
+        diagnosis: "primary biliary cirrhosis", 
+        specialty: true,
+    },    
+    {
+        drug: "Livdelzi capsule 10 mg",
+        diagnosis: "primary biliary cirrhosis", 
+        specialty: true,
+    }, 
     {
         drug: "Livtencity tablet",
         diagnosis: "cytomegalovirus", 
@@ -1414,7 +1434,19 @@ const drugDatabase = [ // for getQuantity()
         altDiagnosis: "schizophrenia",
     },
     {
-        drug: 'Rezdiffra 80 mg tablet',
+        drug: 'Rezdiffra tablet',
+        diagnosis: "nonalcoholic steatohepatitis (NASH)",
+        formulary: false,
+        specialty: true,
+    },
+    {
+        drug: 'Rezdiffra tablet 80 mg',
+        diagnosis: "nonalcoholic steatohepatitis (NASH)",
+        formulary: false,
+        specialty: true,
+    },
+    {
+        drug: 'Rezdiffra tablet 100 mg',
         diagnosis: "nonalcoholic steatohepatitis (NASH)",
         formulary: false,
         specialty: true,
@@ -1948,6 +1980,11 @@ const drugDatabase = [ // for getQuantity()
     }, 
     {
         drug: 'Xolair syringe 150 mg/mL',
+        diagnosis: "idiopathic urticaria",
+        specialty: true, 
+    }, 
+    {
+        drug: 'Xolair syringe 300 mg/mL',
         diagnosis: "idiopathic urticaria",
         specialty: true, 
     }, 
