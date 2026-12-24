@@ -1984,7 +1984,7 @@ const drugDatabase = [ // for getQuantity()
         specialty: true, 
     }, 
     {
-        drug: 'Xolair syringe 300 mg/mL',
+        drug: 'Xolair syringe 300 mg/2 mL',
         diagnosis: "idiopathic urticaria",
         specialty: true, 
     }, 
