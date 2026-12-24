@@ -1220,12 +1220,12 @@ const oscarHolidays = [
     // 2027 [needs verified]
     ['01-01-2027', "New Year's Day"],
     ['01-18-2027', "Martin Luther King, Jr Day (working holiday)"],
-    ['2027-05-31', "Memorial Day"],
-    ['2027-06-19', "Juneteenth (working holiday)"],
-    ['2027-07-04', "Independence Day"],
-    ['2027-09-06', "Labor Day"],
-    ['2027-11-25', "Thanksgiving Day"],
-    ['2027-12-25', 'Christmas Day'],
+    ['05-31-2027', "Memorial Day"],
+    ['06-19-2027', "Juneteenth (working holiday)"],
+    ['07-04-2027', "Independence Day"],
+    ['09-06-2027', "Labor Day"],
+    ['11-25-2027', "Thanksgiving Day"],
+    ['12-25-2027', 'Christmas Day'],
 
     // 2028
     ['2028-01-01', "New Year's Day"]
