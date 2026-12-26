@@ -169,6 +169,7 @@ const fullDiagnosisList = [
     'myocardial infarction',
 
     'narcolepsy',
+    'nasal polyp',
     'necrotizing fasciitis',
     'neoplasm-related pain',
     'neuralgia',
@@ -1435,18 +1436,6 @@ function showInfo(info) {
     div.classList.toggle('showContent');  
 }
 
-// When 'Copy' clicked for appeal and iro notes
-/*
-function copyAppealText() {
-    let element = 'appealDenial';
-    let textToCopy = document.getElementById(element).value;
-    navigator.clipboard.writeText(textToCopy);
-
-    let spanName = element + 'Copied';
-    animateText(spanName);
-}
-    */
-
 function copyIROtext() {
     addSavedNote('iro');
     let element = 'iroCompleteNote';
@@ -1477,7 +1466,6 @@ function hideOverflow(element) {
     document.getElementById(element).classList.add('overflow-hidden');
     document.getElementById(element).classList.remove('overflow-visible');
 }
-
 
 
 /* ||| Theme changer */
