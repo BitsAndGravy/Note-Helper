@@ -636,3 +636,11 @@ function copyDenialLanguage() {
         sectionContainer.append(newSection);
         container.prepend(sectionContainer);
     }
+
+function showHelp() {
+    let aboutElements = document.querySelectorAll('.about');
+    aboutElements.forEach((element) => {
+        element.classList.toggle('hideContent');
+        element.classList.toggle('overflow-hidden');
+    });
+}

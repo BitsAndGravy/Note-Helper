@@ -6,6 +6,17 @@ a.color-heading-text {
     color: var(--heading-text)
 }
 
+.about {
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 20px;
+    box-shadow: 5px 10px 15px var(--shadow);
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: 10px;
+}
+
 .alert {
     --alert-foreground-color: #222222;
     --alert-background-color: #eeeeee;

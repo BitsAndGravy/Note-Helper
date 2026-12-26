@@ -50,6 +50,16 @@
                             <span>Settings</span>
                         </a>
                     </li>
+
+                    <li>
+                        <a class="align-center flex justify-center color-heading-text" onclick="showHelp()">
+
+                            <span class="material-symbols-outlined margin-zero">
+                                help
+                            </span>
+                            <span>Help</span>
+                        </a>
+                    </li>
                 </ul>
             </nav>
         </div>
@@ -88,6 +98,22 @@
                                         </select>
                                     </div>
                                 </div>
+
+                                <div class="about hideContent overflow-hidden">
+                                    <p>
+                                        <strong>Drug name:</strong> Start typing to see a suggestion from the drug database.<br>
+                                        Hit [tab] to accept the suggestion and move to the next input.<br>
+                                        Hit [enter] to accept the suggestion and continue typing.<br>
+                                        To not accept a suggestion, click outside of the textbox to continue.<br>
+                                        <br>    
+                                        <strong>Drug suggestion:</strong> If you accept a drug suggestion, it can prefill the diagnosis field, select formulary vs non-formulary.<br>
+                                        If the drug name outline turns red, that indicates a specialty drug.<br>
+                                        To see the drug database and all associated settings (e.g. specialty, formulary, diagnoses), go to the Settings page and scroll to the bottom.<br>
+                                        <br>
+                                        <strong>Theme selector:</strong> Changes the colors of Note helper.<br>
+                                        You can hide the theme selector from the Settings page by unselecting "Show theme select". It will still be there, it will just be invisible. <br>
+                                        For a full list of options and visual samples, see "Browse themes" from the top menu.<br>
+                                </div>
                                         
                                 <div class="flex align-center justify-space-between">
                                     <div>
@@ -104,6 +130,15 @@
                                     <span id="time">0:00</span>
                                 </div>
 
+                                <div class="about hideContent overflow-hidden">
+                                    <p>
+                                        <strong>Timer:</strong> Keeps track of how long you work on a case.<br>
+                                        Timer starts when you finish typing a drug. It resets when you change the drug name or click the "Reset" button at the bottom.<br>
+                                        Can be hidden in Settings page by unselecting "Show timer". <br> 
+                                        Timer may be unreliable if your computer goes to sleep or your browser pauses.<br>
+                                    </p>
+                                </div>
+
                                 <div>
                                     <label for="urgent">03.</label> 
 
@@ -118,6 +153,13 @@
                                         id="isExpedited"
                                         name="expedited">
                                         <label for="isExpedited">Expedited</label>
+                                </div>
+
+                                <div class="about hideContent overflow-hidden">
+                                    <p>
+                                        <strong>Urgent: </strong>Determined by the provider, will be shown in PAHub.<br>
+                                        <strong>Expedited: </strong>Provider requests expedited review as indicated by rxcrt slack channel.<br>
+                                    </p>
                                 </div>
 
                                 <div class="suggest-container">
@@ -137,16 +179,33 @@
                                         onclick="changeDiagnosis()"
                                         tabindex="-1"></button>
                                 </div>
+
+                                <div class="about hideContent overflow-hidden">
+                                    <p>
+                                        <strong>Diagnosis: </strong>May be pre-filled if the drug name entered is found in the drug database.<br>
+                                        Start typing to see a suggestion from the diagnosis database. Press [tab], [enter], or click similar to drug name to continue. <br>
+                                        Diagnosis database may be found on the Settings page below the drug database.<br>
+                                        <br>
+                                        <strong>Alternate diagnosis: </strong>If there is an alternative diagnosis associated with the drug name, it will appear as a button.<br>
+                                        Click the button to accept the alternaive suggestion.<br>
+                                    </p>
+                                </div>
                                 
-                                <label for="state">05.</label>
-                                <select name="state" id="state" onchange="checkState();">
-                                    <!-- for list see stateClientList -->
-                                    <!-- for function that builds select options see createStateSelectOptions() -->
-                                </select>
-                                <br>
+                                <div>
+                                    <label for="state">05.</label>
+                                    <select name="state" id="state" onchange="checkState();">
+                                        <!-- for list see stateClientList -->
+                                        <!-- for function that builds select options see createStateSelectOptions() -->
+                                    </select>
+                                </div>
+                                
+                                <div class="about hideContent overflow-hidden">
+                                    <p>
+                                        <strong>State: </strong>Default state may be changed in the Settings page under the "Miscellaneous" heading. Choosing blank as default is an option.<br>
+                                    </p>
+                                </div>
 
                                 <div>
-
                                     <label for="qsetResult">06.</label> 
                                         <input
                                             type="radio"
