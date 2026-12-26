@@ -607,9 +607,15 @@ function resetForm() { // After clicking the Reset button
 
         // Shows if falseQL selected, default hidden.
         function showProperQuantity() { // Also triggered by changing properQuantity
-            let destination = document.getElementById('showProperQuantity');
-            let source = document.getElementById('properQuantity');
-            destination.innerText = "#" + source.value + ".";
+
+            let form = document.getElementById('mainForm');
+            let QTcomment = document.getElementById('showProperQuantity');
+            
+            if(form.properQuantity.value) {
+                QTcomment.innerText = `#${form.properQuantity.value}.`;
+            } else {
+                QTcomment.innerText = '';
+            }
         }
 
     function gotoFirstField() {
@@ -886,19 +892,29 @@ function showQL() {
         hideContent('commentDiv');
         comment.tabIndex = -1;
     }
+    showProperQuantity();
 }
 
+
+
+
 // When 70 or 76 is selected.
-// Note that there are two sections related to quantity.
-    // quantityDiv which contains quantity textbox and False QL checkbox.
-    // properQuantityDiv which contains True QL textbox. 
+// Note that there are three sections related to quantity.
+    // quantityDiv
+        // Contains quantity textbox and False QL checkbox.
+        // Settings allow to be always shown or only shown for non-75-Standard PA cases.
+        // Selecting False QL opens properQuantityDiv and commentDiv.
+    // properQuantityDiv which contains True QL textbox.
+    // commentDiv which contains the context for true QL (approve as vs reviewed for).
 function showQuantity() {
     checkNFStates();
     appealBuilderUpdate();
 
-    let alwaysShowQuantity = localStorage.getItem('alwaysShowQuantity'); // Check settings
+    // Check saved settings
+    let alwaysShowQuantity = localStorage.getItem('alwaysShowQuantity'); 
 
-    if(alwaysShowQuantity == 'no') {    // If 'always show quantity' is not selected in settings:
+    // If 'always show quantity' is not selected in settings, handle showing/hiding quantityDiv
+    if(alwaysShowQuantity == 'no') {    
         let form = document.getElementById('mainForm');
         
         // If 76 and/or 70 is selected:
@@ -910,9 +926,8 @@ function showQuantity() {
             document.getElementById('quantity').tabIndex = 0;
             document.getElementById('falseQL').tabIndex = 0;
 
-        } 
-        else { // If neither 70 nor 76 are selected:
-            
+        } else { 
+            // If neither 70 nor 76 are selected:
             hideContent('quantityDiv');
 
             // Skip the input when tabbing because it's hidden now
@@ -921,14 +936,10 @@ function showQuantity() {
             
             // Since qty and falseQL are hidden, uncheck the box
             document.getElementById('falseQL').checked = false;
-
-            // Run function that hides falseQL stuff (will hide it because we just unchecked the box to show it)
-            showQL();
-
         }
     } 
-    // If setting is 'yes' to always show quantity, do nothing 
-    
+    // If False QL not selected, show/hide properQuantityDiv and commentDiv as appropriate
+    showQL();    
 }
 
 
