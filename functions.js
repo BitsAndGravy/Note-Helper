@@ -889,6 +889,9 @@ function showQL() {
 }
 
 // When 70 or 76 is selected.
+// Note that there are two sections related to quantity.
+    // quantityDiv which contains quantity textbox and False QL checkbox.
+    // properQuantityDiv which contains True QL textbox. 
 function showQuantity() {
     checkNFStates();
     appealBuilderUpdate();
@@ -898,7 +901,7 @@ function showQuantity() {
     if(alwaysShowQuantity == 'no') {    // If 'always show quantity' is not selected in settings:
         let form = document.getElementById('mainForm');
         
-        // If 70 and/or 76 is selected:
+        // If 76 and/or 70 is selected:
         if(form.rejectQL.checked || form.rejectCode.value === '70-Non-formulary') {
             // Add class to make it visible, remove class that hides it
             showContent('quantityDiv');
