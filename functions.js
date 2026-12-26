@@ -440,14 +440,7 @@ function checkForm() { // Used for the Save button. checks if age input is fille
                     // If gender only, "Gender."
                     '. '    
                     // If none, blank.
-                    : '';   
-            
-            /* test for toggle; switching back to radio options due to better visual consistency
-            let gender = form.gender.checked ? 'Male' : 'Female';
-            textOutput += gender;
-            textOutput += form.age.value ? ` age ${form.age.value}. ` : '. ';
-            */
-
+                    : '';  
 
             textOutput += `Joined plan ${form.member.value || '[member date]'}.\n\n`;
 
@@ -472,7 +465,13 @@ function checkForm() { // Used for the Save button. checks if age input is fille
             textOutput += (form.clinical.value ? `${form.clinical.value}\n\n` : '\n');
 
         // RECOMMENDATION heading
-        textOutput += 'RECOMMENDATION\n';
+        textOutput += 'RECOMMENDATION';
+        let outcomeSetting = localStorage.getItem('showOutcome');
+        if(outcomeSetting === 'yes') {
+            textOutput += `${form.outcome.value}\n`;
+        } else {
+            textOutput += '\n';
+        }
         textOutput += form.conclusion.value;
         textOutput += form.falseQL.checked ? `\n\nNot a true QL; ${form.comment.value} #${form.properQuantity.value}` : '';
 
@@ -1512,6 +1511,7 @@ const settingDefault = {
     requireAge: 'no',  
     showTimer: 'yes',
     showTheme: 'yes',
+    showOutcome: 'no',
 }
 
 const savedTheme = localStorage.getItem('theme');

@@ -491,6 +491,27 @@
                                     placeholder="conclusion"></textarea>
                                 <br>
 
+                                <!-- outcome, to be shown per settings -->
+                                 <div id="outcomeDiv" class="hideContent overflow-hidden">
+                                    <label for="outcome">2Z.</label>
+                                    <input 
+                                        type="radio" 
+                                        id="outcomeApprove"
+                                        name="outcome"
+                                        value=": APPROVE"
+                                        tabindex="-1"
+                                        checked>
+                                        <label for="outcomeApprove">Approve</label>
+
+                                    <input
+                                        type="radio"
+                                        id="outcomeDeny"
+                                        name="outcome"
+                                        tabindex="-1"
+                                        value=": DENY">
+                                        <label for="outcomeDeny">Deny</label>
+                                 </div>
+
                                 <!--True QL comment: Hide until falseQL checked-->
                                 <div id="commentDiv" class="hideContent overflow-hidden"> 
                                     <label 

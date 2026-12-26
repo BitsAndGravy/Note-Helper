@@ -6,6 +6,7 @@ window.onload = function() {
     document.getElementById('themeSelect').value = localStorage.getItem('theme');
     processDates();
 
+    let form = document.getElementById('mainForm');
     // CaseType only changes when you leave the field. Using onChange still ran the function for each result when typing to find an object.
     let isFocused = false;
     const caseType = document.getElementById('caseType');
@@ -53,6 +54,17 @@ window.onload = function() {
             showTimerSpan.classList.add('showTimer');
         } else {
             showTimerSpan.classList.add('display-none');
+        }
+
+    // Check setting for show outcome inputs
+        let showOutcome = localStorage.getItem('showOutcome');
+
+        if (showOutcome == 'yes') {
+            document.getElementById('outcomeDiv').classList.add("showContent");
+        } else {
+            showQuantityDiv.classList.add("hideContent");
+            form.outcomeApprove.tabIndex = 0;
+            form.outcomeDeny.tabIndex = 0;
         }
 
     /* || Word prediction, see predictWords() in functions */

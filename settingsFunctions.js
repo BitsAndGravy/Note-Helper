@@ -4,6 +4,7 @@ const settingsList = [
     'showTimer', 
     'showTheme',
     'alwaysShowQuantity', 
+    'showOutcome',
 ]
 
 window.onload = function() {
