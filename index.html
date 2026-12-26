@@ -265,6 +265,7 @@
                                             <div>
                                                 <div><strong>Find the eligibility window for a reopening or appeal.</strong></div>
                                                 <div>Choose the start date (i.e. date initial case denied) or the end date (i.e. date the second request was received).</div>
+                                                <div>* At this time, the calculator does not account for holidays. </div>
                                             </div>
 
                                             <!--<br>
@@ -863,6 +864,9 @@
                 </div>
                 
 
+
+
+
                 <!-- IRO note builder; hidden until 'send to IRO' checked -->
                 <div class="flex justify-center">
                     <div id="iroNoteDiv" class="container-mini hideContent overflow-hidden" oninput="buildIROnote()">
@@ -909,10 +913,6 @@
                                         id="iroDueDate"
                                         tabindex="-1"
                                         placeholder="iro due date and time">
-                                    <!-- Hiding in favor of calculateIRObutton above
-                                        <button id="A6copyButton" type="button" tabindex="-1" onclick="fillDate(3)">3 days*</button>
-                                        -->
-                                    
 
                                     <br>
                                     <label for="iroClinicalSummary">I5</label>

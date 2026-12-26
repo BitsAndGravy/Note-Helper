@@ -1231,6 +1231,7 @@ function iroChecked() {
 // List of holidays
 const oscarHolidays = [
     // 2026
+    ['10-13-2026', "Jonathan's Birthday"],
     ['12-25-2026', 'Christmas Day'],
 
     // 2027 [needs verified]
@@ -1397,22 +1398,33 @@ function calculateIROdueDate() {
             return hoursApart > 48;
         }
 
+    // Check for upcoming holidays (withing the next 30 days)
     function checkUpcomingHolidays() {
         let today = new Date ();
-        let endDate = today.addDays(10);
+        let endDate = today.addDays(30);
+        let startDate = today.subtractDays(30);
         let upcomingHolidayHeading = '\n\n--Upcoming holidays--';
+        let pastHolidayHeading = '\n\n--Recent holidays--'
         let upcomingHolidayText = '';
+        let pastHolidayText = '';
         for(date of oscarHolidays) {
             let holidayDate = new Date(date[0])
-            if((holidayDate <= endDate) && (holidayDate <= endDate)) {
-                upcomingHolidayText += `\n${date[1]} is on ${date[0]}`;
+            // Check if holiday is between today and 30 days from now (inclusive)
+            if((holidayDate >= today) && (holidayDate <= endDate)) {
+                upcomingHolidayText += `\n${date[0]} is ${date[1]}`;
+            }
+            if((holidayDate >= startDate) && (holidayDate <= today)) {
+                pastHolidayText += `\n${date[0]} was ${date[1]}`;
             }
         }
         if(upcomingHolidayText === '') {
-            upcomingHolidayText += "\nNo holidays in the next 10 days."
+            upcomingHolidayText += "\nNo holidays in the next 30 days."
+        }
+        if(pastHolidayText === '') {
+            pastHolidayText += "\nNo holidays in the past 30 days."
         }
 
-        return upcomingHolidayHeading + upcomingHolidayText;
+        return upcomingHolidayHeading + upcomingHolidayText + pastHolidayHeading + pastHolidayText;
     }
 
 // Change tabIndex, typically to 0 or -1 in response to when content hidden or shown
