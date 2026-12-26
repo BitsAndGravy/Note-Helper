@@ -551,10 +551,10 @@ function copyDenialLanguage() {
         heading.className = 'align-center flex heading justify-space-between sticky-heading';
 
         const headingTitle = document.createElement('h3');
-        headingTitle.textContent = title;
+        headingTitle.textContent = title ? title : '[no drug name]';
 
         const timestamp = document.createElement('small');
-        timestamp.textContent = `Added on: ${getFormattedTimestamp()}`;
+        timestamp.textContent = `Saved ${getFormattedTimestamp()}`;
         timestamp.style.display = 'block';
         timestamp.className = 'padding-right-10';
 
