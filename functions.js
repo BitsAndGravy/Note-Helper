@@ -341,12 +341,15 @@ function checkForm() { // Used for the Save button. checks if age input is fille
     let char = document.getElementById('characterCount');
     let requireAge = localStorage.getItem('requireAge');
 
+    // If age is required, check if it is blank.
     if (requireAge == 'yes') {
         alertMessage += form.age.value ? '' : 'Age field is blank. ';
     }
 
+    // Check character limit
     alertMessage += char.classList.contains('characterLimitRed') ? 'Over character limit of 2,000. ' : '';
 
+    // Check that a reject code is selected (i.e. prevent selecting 'None' amd 76 is unchecked)
     if ((form.rejectCode.value === '') && (!form.rejectQL.checked)) {
         alertMessage += 'Please select a reject code (70/75/608 and/or 76).'
     }
@@ -354,11 +357,13 @@ function checkForm() { // Used for the Save button. checks if age input is fille
     let alert = document.getElementById('alert');
     let alertText = document.getElementById('alert-text');
 
+    // If there is an alert, show it
     if (alertMessage !== '') {
         alertText.innerText = alertMessage;
         alert.classList.remove('display-none');
         alert.classList.add('shake');   
     } else {
+    // Otherwise, save the note
         alert.classList.add('display-none');
         preSaveFunctions();
         saveNote();
@@ -877,6 +882,7 @@ function showQL() {
     let qt = document.getElementById('properQuantity');
     let comment = document.getElementById('comment');
 
+    // If False QL checked, show additional options.
     if (check.checked) {
         showContent('properQuantityDiv');
         qt.tabIndex = 0;
@@ -885,12 +891,14 @@ function showQL() {
         comment.tabIndex = 0;
     } 
     else {
+    // else hide options
         hideContent('properQuantityDiv');
         qt.tabIndex = -1;
 
         hideContent('commentDiv');
         comment.tabIndex = -1;
     }
+    // show the value for proper quantity (at the bottom). Effectively clears the value after Reset is clicked.
     showProperQuantity();
 }
 
@@ -1260,8 +1268,16 @@ function calculateIROdueDate() {
         let iroDue = new Date(tat);
 
         // Condition 1: More than 3 business days remaining
-        if (tat > threeBusinessDays) {
-            iroSpan.innerText = 'Three or more business days remaining:\n' + 'One business day in advance of the actual due date.\n' + 'Leave in IRO queue.';
+        // Remove time from TAT (i.e. date only)
+        let tatDate = new Date(tat);
+        tatDate.setHours(0, 0, 0, 0);
+
+        // Get three business days out (date only)
+        let threeBusinessDaysDateOnly = new Date(threeBusinessDays);
+        threeBusinessDaysDateOnly.setHours(0, 0, 0, 0);
+
+        if (tatDate > threeBusinessDaysDateOnly) {
+            iroSpan.innerText = 'More than three business days remaining:\n' + 'One business day in advance of the actual due date.\n' + 'Leave in IRO queue.';
             iroDue = tat.subtractBusinessDays(1);
 
             // If due on a weekend, give an extra day to review
@@ -1272,18 +1288,19 @@ function calculateIROdueDate() {
             iro.value = formattedIROdate;
 
             
-        // Condition 2: Due on business day 3
+        // Condition 2: More than 48 hours, 3 or fewer business days
         } else if(between48hoursAnd3days(tat, threeBusinessDays, today)) {
             iroSpan.innerText = 'Between 48 hours and 3 business days remaining:\n' + 'Twenty-four hours in advance of the actual due date\n' + 'Leave in IRO queue.';
 
             
-            // If Monday, make due on Friday, else due 24 hours prior
+            // If TAT is a Monday, make IRO due on Friday (instead of Sunday), else due 24 hours prior
             if(tat.getDay() == 1) {
                 iroDue.setHours(tat.getHours() - 72);
             } else {
                 iroDue.setHours(tat.getHours() - 24);
             }
 
+            // Format for sending to IRO
             let formattedIROdue = new Date(iroDue).toLocaleDateString("en-US", {
                 month: '2-digit',
                 day: '2-digit',
@@ -1343,6 +1360,38 @@ function calculateIROdueDate() {
     
     // Upcoming holidays
     iroSpan.innerText += checkUpcomingHolidays();
+}
+
+function iroDueCalculator() {
+    let today = new Date();
+    let text = document.getElementById('iroTest');
+
+    // TAT (turnaround time), when the case is due
+    let tat = new Date(document.getElementById('tatDueDate').value);
+
+    // 1. Case Elapsed.
+    if (tat < today) {
+        text.innerText = 'elapsed';
+    } else {
+        text.innerText = 'not elapsed';
+    }
+
+    // 2. Due within 48 hours.
+    
+
+    // Calculate 48 hours from now.
+        // Hours are only counted on business days.
+        // Return weekends and/or holidays if they occur.
+        // Example: 
+            // The case is due within 48 hours, calculated as 11-01-2026, due to the weekend. 
+            // IRO due date is 3 business days from now, calculated as 11-4-2026, due to the weekend and Halloween.
+            // Push to MD queue.
+        // Break.
+
+    // Calculate 3 business days from now.
+        // If sooner, follow 48 hours to 3 business days
+        // If after, follow 4 or more business days
+
 }
 
     function between48hoursAnd3days(tat, threeDays, today) {
