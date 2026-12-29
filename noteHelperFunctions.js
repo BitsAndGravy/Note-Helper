@@ -155,7 +155,7 @@ function qsetResultUpdate() {
     let form = document.getElementById('mainForm');
     
     if(form.source.value !== 'ePA (web)') {
-        form.qsetIncomplete.checked = true;
+        form.qsetDenial.checked = true;
     }
 }
 
