@@ -1217,6 +1217,16 @@ const drugDatabase = [
         specialty: true, 
     }, 
     {
+        drug: 'Nivestym syringe',
+        diagnosis: 'neutropenia',
+        specialty: true, 
+    }, 
+    {
+        drug: 'Nivestym syringe 480 mcg/0.8 mL',
+        diagnosis: 'neutropenia',
+        specialty: true, 
+    }, 
+    {
         drug: 'Nucala 100 mg/mL auto-injector',
         diagnosis: 'chronic obstructive pulmonary disease',
         specialty: true, 
@@ -1246,6 +1256,11 @@ const drugDatabase = [
         drug: "Omnipod 5 pods",
         diagnosis: "T1DM",
     }, 
+    {
+        drug: 'Opsynvi tablet', 
+        diagnosis: 'pulmonary hypertension',
+        specialty: true,
+    },
     {
         drug: "Opzelura cream", 
         diagnosis: "atopic dermatitis",
