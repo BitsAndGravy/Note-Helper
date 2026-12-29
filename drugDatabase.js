@@ -1629,6 +1629,18 @@ const drugDatabase = [
         formulary: false,
     }, 
     {
+        drug: 'Stelara syringe', 
+        diagnosis: "Crohn's disease",
+        formulary: false,
+        specialty: true,
+    }, 
+    {
+        drug: 'Stelara syringe 90 mg/mL', 
+        diagnosis: "Crohn's disease",
+        formulary: false,
+        specialty: true,
+    }, 
+    {
         drug: "Stiolto Respimat", 
         diagnosis: "COPD",
         formulary: false,
