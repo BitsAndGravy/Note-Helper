@@ -536,6 +536,7 @@ function resetForm() { // After clicking the Reset button
     document.getElementById('appealForm').reset();
     document.getElementById('iroForm').reset();
 
+    outcomeValidation(); // enable NMI and BE as Deny will be selected.
     calculateIROdueDate(); // Reset hint text for IRO due date builder
     resetCalendar();
     resetThemeSelectSelection(); // Sets themeSelect to current theme (resets when form clears)
