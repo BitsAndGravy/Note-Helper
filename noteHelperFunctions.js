@@ -150,6 +150,25 @@ function resetReject() {
     preSaveFunctions();
 }
 
+function outcomeValidation() {
+    // let approve = document.getElementById('outcomeApprove');
+    let deny = document.getElementById('outcomeDeny');
+    let nmi = document.getElementById('outcomeNMI');
+    let be = document.getElementById('outcomeBE');
+
+    if(deny.checked) {
+        nmi.disabled = false;
+        be.disabled = false;
+        
+    } else { // If Approve selected:
+        nmi.disabled = true;
+        nmi.checked = false;
+
+        be.disabled = true;
+        be.checked = false;
+    }
+}
+
 /* || Appeals and IRO stuff */
 
 // Creates note from text and textarea inputs

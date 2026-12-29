@@ -475,8 +475,11 @@ function checkForm() { // Used for the Save button. checks if age input is fille
 
         if(outcomeSetting === 'yes') {
             textOutput += `${form.outcomeRadio.value}`;
-            textOutput += form.outcomeNMI.checked ? `${form.outcomeNMI.value}\n` : '';
-            textOutput += form.outcomeBE.checked ? `${form.outcomeBE.value}\n` : '';
+            if(form.outcomeDeny.checked) {
+                textOutput += form.outcomeNMI.checked ? form.outcomeNMI.value : '';
+                textOutput += form.outcomeBE.checked ? form.outcomeBE.value : '';
+                textOutput += '\n';
+            }
         } else {
             textOutput += '\n';
         }
