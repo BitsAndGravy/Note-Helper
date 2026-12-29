@@ -341,18 +341,24 @@ function checkForm() { // Used for the Save button. checks if age input is fille
     let char = document.getElementById('characterCount');
     let requireAge = localStorage.getItem('requireAge');
 
-    // If age is required, check if it is blank.
-    if (requireAge == 'yes') {
-        alertMessage += form.age.value ? '' : 'Age field is blank. ';
-    }
+    // Adding alerts
+        // Alert 1. If age is required, check if it is blank.
+        if (requireAge == 'yes') {
+            alertMessage += form.age.value ? '' : 'Age field is blank. ';
+        }
 
-    // Check character limit
-    alertMessage += char.classList.contains('characterLimitRed') ? 'Over character limit of 2,000. ' : '';
+        // Alert 2. Check character limit
+        alertMessage += char.classList.contains('characterLimitRed') ? 'Over character limit of 2,000. ' : '';
 
-    // Check that a reject code is selected (i.e. prevent selecting 'None' amd 76 is unchecked)
-    if ((form.rejectCode.value === '') && (!form.rejectQL.checked)) {
-        alertMessage += 'Please select a reject code (70/75/608 and/or 76).'
-    }
+        // Alert 3. Check that a reject code is selected (i.e. prevent selecting 'None' amd 76 is unchecked)
+        if ((form.rejectCode.value === '') && (!form.rejectQL.checked)) {
+            alertMessage += 'Please select a reject code (70/75/608 and/or 76).'
+        }
+
+        // Alert 4. Check if NMI and BE are both checked (i.e. if setting checked for Show Outcome)
+        if(form.outcomeNMI.checked && form.outcomeBE.checked) {
+            alertMessage += 'Both outcome denial options selected. Please choose either NMI or BE, or deselect them both.'
+        }
 
     let alert = document.getElementById('alert');
     let alertText = document.getElementById('alert-text');
