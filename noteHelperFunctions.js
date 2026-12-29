@@ -150,6 +150,15 @@ function resetReject() {
     preSaveFunctions();
 }
 
+// If source is changed to anything other than web, mark qset result as incomplete.
+function qsetResultUpdate() {
+    let form = document.getElementById('mainForm');
+    
+    if(form.source.value !== 'ePA (web)') {
+        form.qsetIncomplete.checked = true;
+    }
+}
+
 function outcomeValidation() {
     // let approve = document.getElementById('outcomeApprove');
     let deny = document.getElementById('outcomeDeny');

@@ -1973,6 +1973,12 @@ const drugDatabase = [
         formulary: false, 
     }, 
     {
+        drug: "Xembify vial",
+        diagnosis: "common variable immunodeficiency",
+        formulary: false, 
+        specialty: true,
+    }, 
+    {
         drug: "Xdemvy eye drops",
         diagnosis: "infestation by Demodex mites",
     }, 
