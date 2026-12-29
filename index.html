@@ -104,7 +104,8 @@
                                         <strong>Drug name:</strong> Start typing to see a suggestion from the drug database.<br>
                                         Hit [tab] to accept the suggestion and move to the next input.<br>
                                         Hit [enter] to accept the suggestion and continue typing.<br>
-                                        To not accept a suggestion, click outside of the textbox to continue.<br>
+                                        - Note that hitting [enter] then [space] shows drug strengths for applicable drugs (e.g. specialty). <br>
+                                        To not accept a suggestion (i.e. do not change what was typed), click outside of the textbox to continue.<br>
                                         <br>    
                                         <strong>Drug suggestion:</strong> If you accept a drug suggestion, it can prefill the diagnosis field, select formulary vs non-formulary.<br>
                                         If the drug name outline turns red, that indicates a specialty drug.<br>
@@ -426,10 +427,8 @@
 
                         <!-- Part 2: The middle bar-->
                         <div class="background-color-secondary border-color-1 padding-5-10-10-10">
-                                <!--<div class="flex align-center">    for toggle as input-->
+                            <div>    
                                 <label for="gender">12.</label> 
-                                
-                                
                                     <input 
                                         type="radio" 
                                         id="female" 
@@ -444,20 +443,9 @@
                                         value="Male"
                                         name="gender">
                                     <label for="male">Male</label>
-                        
-                        
-                                    
-                                    <!--<input type="checkbox" id="gender" class="toggleCheckbox" />
-                                        <label for="gender" class='toggleContainer'>
-                                        <div>Female</div>   
-                                        <div>Male</div>
-                                        </label>
-                                    
-                                
-                                
-                                </div>-->
-                                <br>
+                            </div>
 
+                            <div>
                                 <label for="age">13.</label>
                                 <input 
                                     type="text" 
@@ -465,8 +453,9 @@
                                     id="age" 
                                     name="age" 
                                     placeholder="age">
-                                <br>
+                            </div>
 
+                            <div>
                                 <label for="member">14.</label>
                                 <input 
                                     type="text" 
@@ -475,16 +464,16 @@
                                     placeholder="joined plan" 
                                     value="1-2026"
                                     class="memberWidth">
+                            </div>
 
-                                <br>
-
+                            <div>
                                 <label for="newMember">15.</label>
                                 <input 
                                     type="checkbox"
                                     id="newMember"
                                     onclick="addNewMember()">
                                 <label for="newMember">New member</label>
-                                <br>
+                            </div>
                         </div>
 
                         <!-- Part 3 (below the middle bar) -->
@@ -552,11 +541,11 @@
 
                                 <!-- outcome, to be shown per settings -->
                                  <div id="outcomeDiv" class="hideContent overflow-hidden">
-                                    <label for="outcome">2Z.</label>
+                                    <label for="outcomeRadio">21a.</label>
                                     <input 
                                         type="radio" 
                                         id="outcomeApprove"
-                                        name="outcome"
+                                        name="outcomeRadio"
                                         value=": APPROVE"
                                         tabindex="-1"
                                         checked>
@@ -565,10 +554,27 @@
                                     <input
                                         type="radio"
                                         id="outcomeDeny"
-                                        name="outcome"
+                                        name="outcomeRadio"
                                         tabindex="-1"
-                                        value=": DENY">
+                                        value=": DENY"
+                                        checked>
                                         <label for="outcomeDeny">Deny</label>
+
+                                    <input
+                                        type="checkbox"
+                                        id="outcomeNMI"
+                                        name="outcomeCheckbox"
+                                        tabindex="-1"
+                                        value=" - NMI">
+                                        <label for="outcomeNMI">NMI</label>
+
+                                    <input
+                                        type="checkbox"
+                                        id="outcomeBE"
+                                        name="outcomeCheckbox"
+                                        tabindex="-1"
+                                        value=" - BENEFIT EXCLUSION">
+                                        <label for="outcomeBE">BE</label>
                                  </div>
 
                                 <!--True QL comment: Hide until falseQL checked-->

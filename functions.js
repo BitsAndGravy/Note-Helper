@@ -472,8 +472,11 @@ function checkForm() { // Used for the Save button. checks if age input is fille
         // RECOMMENDATION heading
         textOutput += 'RECOMMENDATION';
         let outcomeSetting = localStorage.getItem('showOutcome');
+
         if(outcomeSetting === 'yes') {
-            textOutput += `${form.outcome.value}\n`;
+            textOutput += `${form.outcomeRadio.value}`;
+            textOutput += form.outcomeNMI.checked ? `${form.outcomeNMI.value}\n` : '';
+            textOutput += form.outcomeBE.checked ? `${form.outcomeBE.value}\n` : '';
         } else {
             textOutput += '\n';
         }
