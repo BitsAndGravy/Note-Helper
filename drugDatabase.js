@@ -113,6 +113,11 @@ const drugDatabase = [
         quantityLimitCriteria: true, 
     },  
     {
+        drug: "ambrisentan tablet",
+        diagnosis: 'pulmonary hypertension', 
+        specialty: true,
+    },  
+    {
         drug: "Anzupgo cream",
         diagnosis: "atopic dermatitis", 
         altDiagnosis: "chronic hand eczema",
