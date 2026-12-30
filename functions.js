@@ -237,6 +237,7 @@ const mdSpecialtyList = [
     'behavioral health',
     'cardiology',
     'critical care',
+    'dermatology',
     'emergency medicine',
     'endocrinology',
     'ENT',
