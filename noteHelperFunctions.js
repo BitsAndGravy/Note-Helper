@@ -666,7 +666,7 @@ function copyDenialLanguage() {
     }
 
 function showHelp() {
-    let aboutElements = document.querySelectorAll('.about');
+    let aboutElements = document.querySelectorAll('.about-container');
     aboutElements.forEach((element) => {
         element.classList.toggle('hideContent');
         element.classList.toggle('overflow-hidden');

@@ -99,37 +99,31 @@
                                     </div>
                                 </div>
 
-                                <div class="about hideContent overflow-hidden">
-                                    <p>
-                                        <strong>Drug search</strong> 
-                                    </p>
-                                    <ul>
-                                        <li>Start typing to see a suggestion from the drug database.</li>
-                                        <li>Hit [tab] to accept the suggestion and move to the next input.</li>
-                                        <li>Hit [enter] to accept the suggestion and continue typing.</li>
-                                        <li>Note that hitting [enter] then [space] shows drug strengths for applicable drugs (e.g. specialty).</li>
-                                        <li>To not accept a suggestion (i.e. do not change what was typed), click outside of the textbox to continue.</li>
-                                    </ul>
+                                <div class="about-container hideContent overflow-hidden">
+                                    <div class="about-text">
+                                        <h4>Drug search</h4> 
+                                        <ul>
+                                            <li>Start typing to see a suggestion from the drug database.</li>
+                                            <li>Hit [tab] to accept the suggestion and move to the next input.</li>
+                                            <li>Hit [enter] to accept the suggestion and continue typing.</li>
+                                            <li>Note that hitting [enter] then [space] shows drug strengths for applicable drugs (e.g. specialty).</li>
+                                            <li>To not accept a suggestion (i.e. do not change what was typed), click outside of the textbox to continue.</li>
+                                        </ul>
 
-                                    <p>
-                                        <strong>What else drug search does</strong>
-                                    </p>
-                                    <ul>
-                                        <li>If you accept a drug suggestion, it can prefill the diagnosis field, select formulary vs non-formulary.</li>
-                                        <li>If the drug name outline turns red, that indicates a specialty drug.</li>
-                                    </ul>
-                                    <p>
-                                        To see the drug database and all associated settings (e.g. specialty, formulary, diagnoses), go to the Settings page and scroll to the bottom.<br>
-                                        <br>
-                                        <strong>Theme selector</strong>
-                                    </p>
-                                    <ul>
-                                        <li>Changes the colors of Note helper.</li>
-                                        <li>You can hide the theme selector from the Settings page by unselecting "Show theme select". It will still be there, it will just be invisible.</li>
-                                    </ul>
-                                    <p>
-                                        For a full list of options and visual samples, see "Browse themes" from the top menu.
-                                    </p>
+                                        <h4>What else drug search does</h4>
+                                        <ul>
+                                            <li>If you accept a drug suggestion, it can prefill the diagnosis field, select formulary vs non-formulary.</li>
+                                            <li>If the drug name outline turns red, that indicates a specialty drug.</li>
+                                        </ul>
+                                        <p>To see the drug database and all associated settings (e.g. specialty, formulary, diagnoses), go to the Settings page and scroll to the bottom.</p>
+
+                                        <h4>Theme selector</h4>
+                                        <ul>
+                                            <li>Changes the colors of Note helper.</li>
+                                            <li>You can hide the theme selector from the Settings page by unselecting "Show theme select". It will still be there, it will just be invisible.</li>
+                                        </ul>
+                                        <p>For a full list of options and visual samples, see "Browse themes" from the top menu.</p>
+                                    </div>
                                 </div>
                                         
                                 <div class="flex align-center justify-space-between">
@@ -147,15 +141,19 @@
                                     <span id="time">0:00</span>
                                 </div>
 
-                                <div class="about hideContent overflow-hidden">
-                                    <p>
-                                        <strong>Source: </strong>Changing from web to any other option will change qset from approved to denied.<br>
-                                        <br>
-                                        <strong>Timer:</strong> Keeps track of how long you work on a case.<br>
-                                        Timer starts when you finish typing a drug. It resets when you change the drug name or click the "Reset" button at the bottom.<br>
-                                        Can be hidden in Settings page by unselecting "Show timer". <br> 
-                                        Timer may be unreliable if your computer goes to sleep or your browser pauses.<br>
-                                    </p>
+                                <div class="about-container hideContent overflow-hidden">
+                                    <div class="about-text">
+                                        <h4>Source</h4>
+                                        <p>Changing from 'web' to any other option will change qset from 'approved' to 'denied'.</p>
+
+                                        <h4>Timer</h4>
+                                        <p>Keeps track of how long you work on a case.</p>
+                                        <ul> 
+                                            <li>Timer starts when you finish typing a drug. It resets when you change the drug name or click the "Reset" button at the bottom.</li>
+                                            <li>Can be hidden in Settings page by unselecting "Show timer". </li>
+                                            <li>Timer may be unreliable if your computer goes to sleep or your browser pauses.</li>
+                                        </ul>
+                                    </div>
                                 </div>
 
                                 <div>
@@ -174,11 +172,14 @@
                                         <label for="isExpedited">Expedited</label>
                                 </div>
 
-                                <div class="about hideContent overflow-hidden">
-                                    <p>
-                                        <strong>Urgent: </strong>Determined by the provider, will be shown in PAHub.<br>
-                                        <strong>Expedited: </strong>Provider requests expedited review as indicated by rxcrt slack channel.<br>
-                                    </p>
+                                <div class="about-container hideContent overflow-hidden">
+                                    <div class="about-text">
+                                        <h4>Urgent</h4>
+                                        <p>As indicated by PAHub in the top right.</p>
+                                            
+                                        <h4>Expedited</h4>
+                                        <p>As indicated by rxcrt slack channel.</p>
+                                    </div>
                                 </div>
 
                                 <div class="suggest-container">
@@ -199,15 +200,21 @@
                                         tabindex="-1"></button>
                                 </div>
 
-                                <div class="about hideContent overflow-hidden">
-                                    <p>
-                                        <strong>Diagnosis: </strong>May be pre-filled if the drug name entered is found in the drug database.<br>
-                                        Start typing to see a suggestion from the diagnosis database. Press [tab], [enter], or click similar to drug name to continue. <br>
-                                        Diagnosis database may be found on the Settings page below the drug database.<br>
-                                        <br>
-                                        <strong>Alternate diagnosis: </strong>If there is an alternative diagnosis associated with the drug name, it will appear as a button.<br>
-                                        Click the button to accept the alternaive suggestion.<br>
-                                    </p>
+                                <div class="about-container hideContent overflow-hidden">
+                                    <div class="about-text">
+                                        <h4>Diagnosis</h4>
+                                        <p>May be pre-filled based on the drug name as found in the drug database.</p>
+
+                                        <h4>Diagnosis search</h4>
+                                        <p>Works similar to drug search. Diagnosis database may be found on the Settings page below the drug database.</p>
+                                        
+                                        <h4>Alternate diagnosis</h4>
+                                        <ul>
+                                            <li>If the selected drug has an associated alternate diagnosis, it will appear as a button.</li>
+                                            <li>Click the button to accept the alternaive suggestion.</li>
+                                            <li>Example: Drug name Zepbound is entered, which prefills diagnosis with 'OSA' and shows a button for an alt diagnosis of 'obesity'.</li>
+                                        </p>
+                                    </div>
                                 </div>
                                 
                                 <div>
@@ -218,10 +225,18 @@
                                     </select>
                                 </div>
                                 
-                                <div class="about hideContent overflow-hidden">
-                                    <p>
-                                        <strong>State: </strong>Default state may be changed in the Settings page under the "Miscellaneous" heading. Choosing blank as default is an option.<br>
-                                    </p>
+                                <div class="about-container hideContent overflow-hidden">
+                                    <div class="about-text">
+                                        <h4>State</h4>
+                                        <ul>
+                                            <li>IL and NY only: Adds a note when 70-Non-formulary selected to only require T/F with 1 or 2 alternatives.</li>
+                                            <li>Certain states will show a reminder message to consider authorization duration exceptions, step therapy exceptions, and continuation of therapy temporary approvals.</li>
+                                            <li>Changing to NJ sets section to 'Exclusions' in the appeal denial language builder template for benefit exclusions (and vice-versa for all other states and 'Pharmacy Benefits').</li>
+                                        </ul>
+                                        <p>
+                                            Default state may be changed in the Settings page under the "Miscellaneous" heading. Choosing blank as default is an option.
+                                        </p>
+                                    </div>
                                 </div>
 
                                 <div>

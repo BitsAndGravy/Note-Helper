@@ -6,15 +6,27 @@ a.color-heading-text {
     color: var(--heading-text)
 }
 
-.about {
+.about-container {
     color: black;
     background-color: white;
     border: 1px solid black;
     border-radius: 20px;
     box-shadow: 5px 10px 15px var(--shadow);
-    padding-left: 10px;
-    padding-right: 10px;
     margin: 10px;
+}
+
+.about-text {
+    padding: 10px;
+}
+
+.about-text p, ul {
+    margin-top: 0.25em;
+    margin-bottom: 0.25em;
+}
+
+.about-text h4 {
+    margin-top: 1em;
+    margin-bottom: 0.25em;
 }
 
 .alert {
@@ -270,6 +282,11 @@ h3 {
     color: var(--heading-text);
 }
 
+h4 {
+    margin-top: .75em;
+    margin-bottom: .75em;
+}
+
 .heading {
     background-color: var(--header-background);
     padding-left: 10px;
@@ -412,6 +429,11 @@ input[type=text] {
 
 .overflow-visible {
     overflow: visible;
+}
+
+p {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
 }
 
 .padding-2 {
@@ -632,23 +654,19 @@ textarea {
    color: var(--input-text);
    transition: color 0.3s;
  }
-   
 
-
-ul.heading-list {
+ul.heading-list { /* heading for New, Themes, Settings */
     list-style-type: none;
     margin: 0;
     padding: 0;
     display: flex;
 }
 
-
 ul li a { /* Color for links defined elsewhere  */
     display: block;
     padding: 11px 10px;
     text-decoration: none;
 }
-
 
 ul li a:hover {
     background-color: var(--input-accent-color);
