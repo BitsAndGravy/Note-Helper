@@ -1797,6 +1797,18 @@ const drugDatabase = [
         specialty: true,     
     }, 
     {
+        drug: "Tremfya syringe",
+        diagnosis: "Crohn's disease",
+        altDiagnosis: 'ulcerative colitis',
+        specialty: true,     
+    }, 
+    {
+        drug: "Tremfya syringe 200 mg/2 mL",
+        diagnosis: "Crohn's disease",
+        altDiagnosis: 'ulcerative colitis',
+        specialty: true,     
+    }, 
+    {
         drug: "tretinoin cream",
         diagnosis: "acne vulgaris",
         quantityLimitCriteria: true,     
