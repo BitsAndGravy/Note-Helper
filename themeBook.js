@@ -130,9 +130,9 @@ const themeBook = {
         group: 'Hollow Knight',
         optGroup: 'hollow-knight'
     }, 
-    greenpathI: {
-        name: 'greenpath-I', 
-        title: 'Greenpath I', 
+    greenpathHornet: {
+        name: 'greenpath-hornet', 
+        title: 'Greenpath (Hornet)', 
         style: 'dark',
         group: 'Hollow Knight',
         optGroup: 'hollow-knight'
